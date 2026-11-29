@@ -1,6 +1,29 @@
 {
-  "updated": "2026-11-28T05:35:10-06:00",
+  "updated": "2026-11-29T05:36:01-06:00",
   "articles": [
+    {
+      "date": "2026-11-29",
+      "title": "The Tiny Doll Hiding Inside a Very Big Russian Tradition",
+      "category": "Customs and Traditions",
+      "paragraphs": [
+        "Open a doll, and there is another doll inside. Open that one, and there is another. This is the delightful trick of the matryoshka, a set of wooden dolls of decreasing size that nest one inside another. The name is an affectionate diminutive of Matryosha, itself a loving form of the Russian first name Matryona.",
+        "The very first Russian nesting set was made in the 1890s. Craftsman Vasily Zvyozdochkin carved it from a design by Sergey Malyutin, a folk crafts painter who also painted the set. It had eight dolls. The outermost was a mother in traditional dress holding a red-combed rooster, followed by her children, girls and a boy, and finally a baby at the center. Where the idea came from is a bit of a mystery. Some people point to a Japanese nesting doll that arrived at the workshop, though there are serious doubts. Others suggest nesting Easter eggs turned on lathes by Russian woodworkers.",
+        "The doll caught on fast. A set was presented at the 1900 Exposition Universelle in Paris and won a bronze medal. Soon matryoshkas were being made in several places in Russia and shipped around the world. Today they are still mass-produced, usually from linden wood.",
+        "Here is a common misconception: they are not carved from one piece of wood. Makers use a lathe and several types of chisels, including hook, knife, pipe, and spoon, along with handmade wooden calipers matched to the size of each doll. The chisels are hand-forged by a blacksmith, traditionally from car axles or other salvage.",
+        "The traditional outer doll is a woman in a sarafan dress, often with a scarf, apron, and flowers. Over time, themes have widened to fairy tale characters, politicians, athletes, astronauts, and even robots. In some countries the dolls are called babushka dolls, though Russians don't use that name, since babushka means grandmother.",
+        "And the records are impressive. One 51-piece set, painted by Youlia Bereznitskaia and finished in 2003, has a tallest doll of about 21 inches. Its smallest doll measures just 0.12 inches, a speck of a doll tucked away at the very heart of the whole family."
+      ],
+      "words": 355,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Matryoshka doll",
+        "requested": "Matryoshka doll",
+        "url": "https://en.wikipedia.org/wiki/Matryoshka_doll",
+        "pageid": 331080,
+        "revid": 1380229526,
+        "revision_time": "2026-10-14T15:14:22Z"
+      }
+    },
     {
       "date": "2026-11-28",
       "title": "The Giant Tree That Was Once Renamed for Karl Marx",
