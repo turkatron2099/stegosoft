@@ -1,6 +1,29 @@
 {
-  "updated": "2026-11-29T05:36:01-06:00",
+  "updated": "2026-11-30T05:32:49-06:00",
   "articles": [
+    {
+      "date": "2026-11-30",
+      "title": "The Clever Chemistry Hiding in Your Bar of Soap",
+      "category": "How It's Made",
+      "paragraphs": [
+        "Every time you lather up, you are running a tiny chemistry experiment that humans have been refining for thousands of years. Evidence points to soap-like materials being made in ancient Babylon around 2800 BC, which means people have been fighting grime with chemistry for a very long time.",
+        "So what is soap, exactly? It is a salt of a fatty acid. The familiar bar is usually made by saponification: take vegetable or animal oils and fats, known as triglycerides, and treat them with an alkaline solution, often lye. The fats break apart into salts of fatty acids, and glycerin is released. Some makers leave the glycerin in as a softening agent, while others separate it out.",
+        "The choice of alkali changes everything. Sodium hydroxide gives firm soaps, while potassium hydroxide gives softer or even liquid ones. Historically, potassium hydroxide was extracted from the ashes of bracken or other plants. The fats matter too. Coconut, olive, and palm oils, along with tallow (rendered animal fat), each bring a different fatty acid mix and a distinct feel. Seed oils make softer, milder soaps, and soap from pure olive oil, called Castile or Marseille soap, is reputed for its mildness.",
+        "Cleaning itself is a neat trick. Soap molecules have a water-loving end and a fat-loving end. They form tiny spheres called micelles, with the water-loving parts outside and a fat-loving pocket inside that traps oily dirt and shields it from the water. Then the water simply rinses it away. Lathered with a little water, soap can also kill microorganisms by disorganizing their membranes and denaturing their proteins.",
+        "Most body soaps are superfatted, meaning extra fat is included beyond what is needed to use up the alkali. That ensures no lye is left behind, helps cake soaps resist cracking, and replenishes skin oils that washing strips away. Add sand or pumice and you get a scouring soap that exfoliates dead skin cells.",
+        "Here is the delightful twist: soap does far more than clean hands. Metallic soaps, such as lithium stearate, are key ingredients in most lubricating greases. In ancient times, people made grease by adding lime to olive oil, producing calcium soaps. Soap even shows up in modern artists' oil paints, where it helps control how the paint flows."
+      ],
+      "words": 375,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Soap",
+        "requested": "Soap",
+        "url": "https://en.wikipedia.org/wiki/Soap",
+        "pageid": 57875,
+        "revid": 1387767581,
+        "revision_time": "2026-11-25T10:06:35Z"
+      }
+    },
     {
       "date": "2026-11-29",
       "title": "The Tiny Doll Hiding Inside a Very Big Russian Tradition",
