@@ -1,6 +1,30 @@
 {
-  "updated": "2026-11-30T05:32:49-06:00",
+  "updated": "2026-12-01T05:38:27-06:00",
   "articles": [
+    {
+      "date": "2026-12-01",
+      "title": "Magna Carta: The Peace Treaty That Lasted About Three Months",
+      "category": "History",
+      "paragraphs": [
+        "Imagine signing a landmark agreement, and almost immediately everybody involved decides to ignore it. That is roughly what happened to Magna Carta, the document now treated as one of history's great symbols of liberty.",
+        "The story begins with an unpopular king. England's King John had lost most of his ancestral lands in France and spent years taxing his barons to pay for a war that ended in expensive failure in 1214. Many barons already disliked him, and many owed money to the Crown. Rebels in the north and east organized, took an oath to stand fast for the liberty of the church and the realm, and marched on London.",
+        "Peace talks were arranged at Runnymede, a water-meadow beside the River Thames. It was a traditional meeting place, and it sat on neutral ground between the king's Windsor Castle and the rebel base at Staines, so neither side could be caught at a military disadvantage. The Archbishop of Canterbury, Stephen Langton, spent about ten days turning the rebels' rough demands into a charter. By 15 June 1215, the two sides had agreed on a text.",
+        "The charter promised protection of church rights, protection from illegal imprisonment, swift justice, and limits on feudal payments to the Crown. To make sure John behaved, clause 61 created a council of 25 barons. If the king broke the rules and did not fix things within 40 days, they could seize his castles and lands.",
+        "It did not work. Neither side kept its commitments, and Pope Innocent III annulled the charter, which helped spark the First Barons' War. Yet the document kept coming back. It was reissued after John's death, picked up its name \"Magna Carta\" in 1217 to distinguish it from the smaller Charter of the Forest, and was confirmed in 1297 as part of England's statute law.",
+        "Later generations gave it even bigger meaning. Lawyers in the 1500s and 1600s saw it as a restoration of ancient English freedoms, and it influenced American colonists and the United States Constitution. Victorian historians later showed that the original charter was really about the king and his barons, not ordinary people.",
+        "Here is the delightful twist: almost all of it has been repealed, yet three clauses from the 1297 version remain in force in England and Wales today."
+      ],
+      "words": 381,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Magna Carta",
+        "requested": "Magna Carta",
+        "url": "https://en.wikipedia.org/wiki/Magna_Carta",
+        "pageid": 20958,
+        "revid": 1387642245,
+        "revision_time": "2026-11-24T23:27:19Z"
+      }
+    },
     {
       "date": "2026-11-30",
       "title": "The Clever Chemistry Hiding in Your Bar of Soap",
