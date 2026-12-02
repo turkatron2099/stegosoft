@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-01T05:38:27-06:00",
+  "updated": "2026-12-02T05:40:27-06:00",
   "articles": [
+    {
+      "date": "2026-12-02",
+      "title": "Robin Hood: The Outlaw Who Wasn't Always Generous",
+      "category": "Word Origins",
+      "paragraphs": [
+        "Say someone is a \"Robin Hood,\" and everyone knows what you mean: a heroic outlaw standing up against tyranny. But the man behind the name started out a lot grumpier, and a lot less noble, than the one we picture today.",
+        "The earliest hints of him are tantalizingly slim. Around the 1370s, the poem Piers Plowman mentions \"rhymes of Robin Hood.\" By 1405 to 1410, a text called Dives and Pauper was grumbling that people would rather listen to tales and songs of Robin Hood than go to Mass. A proverb from around 1402 even joked that many men speak of Robin Hood and never shot his bow.",
+        "The oldest surviving ballads show a rougher fellow than the movies do. In \"Robin Hood and the Monk,\" he is quick-tempered and violent, and he actually assaults Little John for beating him in an archery contest. He is also not a nobleman. The early ballads call him a yeoman, something in between a knight and a peasant. The Earl of Huntingdon version came later, thanks in part to plays by Anthony Munday at the end of the 16th century. The tale of loyal service to King Richard the Lionheart, with wicked Prince John, only gained currency in the 16th century too. One early ballad names the king as Edward.",
+        "Even the famous \"rob the rich, give to the poor\" motto took a while to arrive. No surviving early ballad shows him giving to the poor, though he does make a big loan to a luckless knight and never requires it to be repaid. The first explicit statement that he habitually robbed the rich for the poor appears in John Stow's Annales of England in 1592, about a century after the Gest was published.",
+        "Maid Marian and Friar Tuck were latecomers too. They seem to have joined the legend through May Day games, rowdy festivals where revelers dressed up as Robin and his band. A French pair named Robin and Marion, who starred in 13th-century pastoral plays, may have wandered across the Channel and merged with the English outlaw. In one early English play, Marian even seems to be a bawdy, ribald woman.",
+        "And the games reached the highest levels. In January 1510, King Henry VIII disguised himself as Robin Hood, brought eleven courtiers and a Maid Marian along, and burst in to surprise his wife, Catherine of Aragon, in her chamber."
+      ],
+      "words": 399,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Robin Hood",
+        "requested": "Robin Hood",
+        "url": "https://en.wikipedia.org/wiki/Robin_Hood",
+        "pageid": 26171,
+        "revid": 1388429042,
+        "revision_time": "2026-11-28T04:31:38Z"
+      }
+    },
     {
       "date": "2026-12-01",
       "title": "Magna Carta: The Peace Treaty That Lasted About Three Months",
