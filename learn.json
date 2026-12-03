@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-02T05:40:27-06:00",
+  "updated": "2026-12-03T05:35:35-06:00",
   "articles": [
+    {
+      "date": "2026-12-03",
+      "title": "The Leaderless Dance of the Starling Flock",
+      "category": "Nature",
+      "paragraphs": [
+        "Picture a cloud of thousands of birds twisting across the evening sky, folding and swooping like smoke in a breeze. No one is in charge. That's the magic of the starling, a small to medium-sized perching bird with a glossy, iridescent sheen and a talent for showing off.",
+        "The spectacle is called a murmuration, named for the low, indistinct murmur of a dense flock's wings. For a long time people wondered how the birds pulled it off. Early study by ornithologist Edmund Selous leaned on the idea of thought-transference. The real answer turned out to be less spooky. By 2013, researchers had used a computer simulation to show that no single bird could control a flock. Instead, each bird synchronizes with its seven closest neighbors, following three simple rules: attraction, repulsion and angular alignment. Overlapping groups pass along each movement, and information moves across the flock very quickly with nearly no loss. Starlings can process some information faster than humans can, so they essentially see faster. The researchers also found that a pancake-shaped flock worked best.",
+        "The swirling is more than pretty. All that pushing, pulling, diving and swooping may confuse and discourage predators such as falcons. Murmurations can last from a few seconds to 45 minutes, and some involve tens of thousands of birds.",
+        "Starlings are talkers too. They have complex vocalizations and can work sounds from their surroundings into their own calls, including car alarms and human speech patterns. They can recognize particular individuals by their calls, and they have been studied for clues about how human language evolved.",
+        "The family is big: 128 species in 36 genera, living across Europe, Asia and Africa, plus northern Australia and tropical Pacific islands. Many Asian species are called mynas, and many African ones are glossy starlings. Their shimmering colors come from the structure of the feathers, not from pigment.",
+        "Here's the delightful part. Starlings have been seen feeding on fermenting, over-ripe fruit, which led people to wonder whether they get tipsy. Laboratory experiments on European starlings found that they have disposal enzymes that break down alcohol very quickly. In Denmark, where murmurations have been estimated to involve a million starlings, the phenomenon is called the Black Sun."
+      ],
+      "words": 367,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Starling",
+        "requested": "Starling",
+        "url": "https://en.wikipedia.org/wiki/Starling",
+        "pageid": 221923,
+        "revid": 1388814560,
+        "revision_time": "2026-11-30T06:24:11Z"
+      }
+    },
     {
       "date": "2026-12-02",
       "title": "Robin Hood: The Outlaw Who Wasn't Always Generous",
