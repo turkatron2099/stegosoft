@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-03T05:35:35-06:00",
+  "updated": "2026-12-04T05:39:27-06:00",
   "articles": [
+    {
+      "date": "2026-12-04",
+      "title": "Why Mrs. Malaprop Is the Pineapple of Politeness",
+      "category": "Word Origins",
+      "paragraphs": [
+        "Imagine being so good at saying the wrong word that your name becomes the word for it. That is exactly what happened to Mrs. Malaprop, a character in Richard Brinsley Sheridan's 1775 play The Rivals. She kept grabbing words that sounded right but meant something else entirely, and audiences loved it.",
+        "A malapropism is the use of a word in place of a similar-sounding one, resulting in a nonsensical, often humorous sentence. Mrs. Malaprop declared that someone was \"the very pineapple of politeness\" when she meant pinnacle. She also said a woman was \"as headstrong as an allegory on the banks of the Nile,\" when the word she wanted was alligator. Sheridan built her name as a joke, too, borrowing from malapropos, which comes from the French phrase mal à propos, literally \"poorly placed.\"",
+        "The trick is much older than Sheridan. Shakespeare's Constable Dogberry, in Much Ado About Nothing, reported that the watch had \"comprehended two auspicious persons,\" meaning apprehended two suspicious ones. For a while, the style even had his name: Dogberryism. Oddly, though, malaprop seems to be the earlier coinage, since Dogberryism is not recorded until 1836. The first known person to use malaprop for a speech error was Lord Byron, in 1814.",
+        "There are rules hiding in the chaos. Malapropisms tend to keep the part of speech of the intended word, and the swapped-in word usually has the same number of syllables and the same stress pattern. That is why a mix-up like \"obtuse\" for \"abstruse\" sounds almost right. It also explains why this is different from a spoonerism or an eggcorn.",
+        "Real people produce them constantly. Yogi Berra is credited with calling a switch hitter \"amphibious\" instead of ambidextrous. Mike Tyson, asked about his plans after a loss, said he might \"fade into Bolivian.\" Stan Laurel made malapropisms a trademark, and Archie Bunker spoke of the \"Women's Lubrication Movement.\"",
+        "My favorite detail comes from New Scientist. An office worker called a colleague \"a vast suppository of information,\" then apologized for his \"Miss-Marple-ism.\" That was possibly the first time anyone committed a malapropism for the word malapropism itself."
+      ],
+      "words": 351,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Malapropism",
+        "requested": "Malapropism",
+        "url": "https://en.wikipedia.org/wiki/Malapropism",
+        "pageid": 145230,
+        "revid": 1387919669,
+        "revision_time": "2026-11-26T00:53:30Z"
+      }
+    },
     {
       "date": "2026-12-03",
       "title": "The Leaderless Dance of the Starling Flock",
