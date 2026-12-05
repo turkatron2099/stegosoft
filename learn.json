@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-04T05:39:27-06:00",
+  "updated": "2026-12-05T05:37:35-06:00",
   "articles": [
+    {
+      "date": "2026-12-05",
+      "title": "Thunder Is Just the Sky Going Boom, Violently",
+      "category": "Everyday Science",
+      "paragraphs": [
+        "Here is a thought for your next storm: that rumble rattling your windows is a shock wave, the same basic kind made by an explosion or a supersonic aircraft. Thunder is the sound caused by lightning, and it can be anything from a long, low rumble to a sudden, loud crack.",
+        "So how does a flash make a boom? The lightning channel heats up astonishingly fast. Over its brief 50 microsecond existence, its temperature climbs from about 20,000 kelvins to about 30,000, then slides down to about 10,000. That sudden heating raises the pressure and makes the air in the bolt's path expand outward faster than sound would normally travel. The result is a shock wave. Near the source, thunder is usually 165 to 180 decibels, and sometimes even over 200.",
+        "People have long wondered where thunder comes from. Early thinkers blamed deities. Ancient Greek philosophers pointed to wind striking clouds or air moving inside them, and the Roman philosopher Lucretius suggested hail colliding in the clouds. By the mid-19th century, the popular idea was that lightning made a vacuum and thunder was its collapse. Scientists have agreed since the 20th century on the shock wave explanation, though they still debate some of the precise mechanisms.",
+        "Not all thunder sounds alike. Claps are loud and brief, lasting 0.2 to 2 seconds. Peals change in loudness and pitch, rolls are irregular mixtures, and rumbles are quieter, low-pitched, and can last more than 30 seconds. Up close, lightning has been described as a clicking or cloth-tearing sound, then a cannon shot, then continuous rumbling.",
+        "You can also use thunder as a built-in distance meter. Lightning is seen before thunder is heard because light is far faster than sound. Count the seconds after a flash, then divide by five for miles or by three for kilometers. A bright flash with an almost instant crack means the strike was very close.",
+        "And here is a delightful bit of history: folklore once explained thunder as gnomes playing ninepins, a tale told to soothe frightened children. The word itself is related to the name of the Norse god Thor, which comes from the Old Norse word for thunder."
+      ],
+      "words": 362,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Thunder",
+        "requested": "Thunder",
+        "url": "https://en.wikipedia.org/wiki/Thunder",
+        "pageid": 94858,
+        "revid": 1383909499,
+        "revision_time": "2026-11-05T14:43:00Z"
+      }
+    },
     {
       "date": "2026-12-04",
       "title": "Why Mrs. Malaprop Is the Pineapple of Politeness",
