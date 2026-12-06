@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-05T05:37:35-06:00",
+  "updated": "2026-12-06T05:39:26-06:00",
   "articles": [
+    {
+      "date": "2026-12-06",
+      "title": "The Pig That Nearly Started a War Between Two Empires",
+      "category": "History",
+      "paragraphs": [
+        "Imagine a dispute between two great nations that ended with exactly one casualty: a pig. That is the story of the Pig War of 1859, a standoff so tense that it involved thousands of men and dozens of guns, yet cost no human lives.",
+        "The trouble began with a vague treaty. In 1846, the United States and Britain agreed to split the Oregon Country, with the border running through the middle of the channel that separates the continent from Vancouver Island. The problem was that two waterways could fit that description: Haro Strait on the west side of the San Juan Islands, and Rosario Strait on the east. Maps of the day were unclear, and a boundary commission set up in 1856 could not settle the matter. Both countries claimed the islands. Britain's Hudson's Bay Company turned San Juan Island into a sheep ranch, while by mid-1859 twenty-five to twenty-nine American settlers had arrived.",
+        "Then came June 15, 1859. Lyman Cutlar, an American farmer, found a pig rooting in his garden and eating his tubers. It was not the first time, so he shot it. The pig belonged to Charles Griffin, an Irishman who ran the Hudson's Bay Company ranch. Cutlar offered $10 in compensation, but Griffin demanded $100. When British authorities threatened to arrest Cutlar, American settlers called for military protection.",
+        "The army answered. Captain George Pickett arrived with 66 soldiers, and the British sent warships in response. Pickett declared, \"We'll make a Bunker Hill of it.\" By August 10, the American force had grown to 461 men with 14 cannons, facing five British warships carrying 70 guns and 2,140 men. One of the American officers, Second Lieutenant Henry Martyn Robert, supervised the building of a redoubt that is now considered the best-preserved fortification of its kind in the United States.",
+        "Cooler heads prevailed. The British governor ordered Captain Geoffrey Hornby to remove the Americans while avoiding a fight if possible, and Hornby waited for Rear Admiral Robert Baynes. When Baynes arrived and sized up the situation, he refused to start a war between two great nations \"over a squabble about a pig.\"",
+        "And here is the delightful twist: the same Robert who built that fortification went on to write Robert's Rules of Order, the famous guide to keeping meetings civil and orderly."
+      ],
+      "words": 384,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Pig War (1859)",
+        "requested": "Pig War (1859)",
+        "url": "https://en.wikipedia.org/wiki/Pig_War_(1859)",
+        "pageid": 340381,
+        "revid": 1389120394,
+        "revision_time": "2026-12-01T22:46:14Z"
+      }
+    },
     {
       "date": "2026-12-05",
       "title": "Thunder Is Just the Sky Going Boom, Violently",
