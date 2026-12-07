@@ -1,69 +1,165 @@
 {
-  "generatedAt": "2026-12-06T22:47:48.092Z",
+  "generatedAt": "2026-12-07T08:20:50.211Z",
   "items": [
     {
-      "title": "Fallout Joins Call of Duty: Mobile Season 11 on December 9",
-      "link": "https://bleedingcool.com/games/fallout-joins-call-of-duty-mobile-season-11-on-december-9/",
-      "summary": "The world of Prime's version of Fallout will be coming to Call of Duty: Mobile Season 11 - Winter Wasteland, launching on December 9",
-      "source": "Bleeding Cool",
-      "topic": "Comics",
-      "date": "2026-12-06T22:42:09.000Z"
-    },
-    {
-      "title": "5 Incredible Movies That Were Hugely Misunderstood Upon Release (Some Fans Still Misinterpret #2)",
-      "link": "https://comicbook.com/movies/list/5-incredible-movies-that-were-hugely-misunderstood-upon-release-some-fans-still-misinterpret-2/",
-      "summary": "Hollywood history is practically littered with movies that struggled to find their audience upon first release. Sometimes, this is a case of a movie’s marketing campaign seeming to promise something different from what…",
-      "source": "ComicBook.com",
-      "topic": "Comics",
-      "date": "2026-12-06T22:42:00.000Z"
-    },
-    {
-      "title": "Star Wars: Knights of the Old Republic Remake Report Reveals New Trailer Likely Dropping Soon",
-      "link": "https://comicbook.com/gaming/news/star-wars-knights-of-the-old-republic-remake-report-reveals-new-trailer-likely-dropping-soon/",
-      "summary": "It’s been five years since Aspyr Media and Sony Interactive Entertainment officially announced the Star Wars: Knights of the Old Republic remake. Since then, time, the swapping of Aspyr Media for Saber Interactive, EA’s…",
-      "source": "ComicBook.com",
-      "topic": "Comics",
-      "date": "2026-12-06T22:40:03.000Z"
-    },
-    {
-      "title": "SNL Cut for Time Sketch: \"Market Talk\" Gets a Little Too Personal",
-      "link": "https://bleedingcool.com/tv/snl-cut-for-time-sketch-market-talk-gets-a-little-too-personal/",
-      "summary": "Check out Amanda Seyfried, Andrew Dismukes, Kenan Thompson, and Jane Wickline in the SNL \"Cut for Time\" sketch, \"Market Talk.\"",
-      "source": "Bleeding Cool",
-      "topic": "Comics",
-      "date": "2026-12-06T22:37:08.000Z"
-    },
-    {
-      "title": "Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch",
-      "link": "https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch",
-      "summary": "A terminally ill Skyrim fan was worried they wouldn't make it to the launch of The Elder Scrolls 6: Sentinel, so Bethesda flew them out to play it early.",
-      "source": "IGN",
-      "topic": "Gaming",
-      "date": "2026-12-06T22:14:21.000Z"
-    },
-    {
-      "title": "This Christmas Will Have Arnold Schwarzenegger Fans Jingling All the Way With a Heroic Costume Auction",
-      "link": "https://comicbook.com/collectibles/news/this-christmas-will-have-arnold-schwarzenegger-fans-jingling-all-the-way-with-a-heroic-costume-auction/",
-      "summary": "Courtesy of 20th Century Fox It is now 30 years since Arnold Schwarzenegger decked the halls with his best known holiday movie, Jingle All the Way. While the film was roundly panned by critics, it has become an…",
-      "source": "ComicBook.com",
-      "topic": "Comics",
-      "date": "2026-12-06T22:10:00.000Z"
-    },
-    {
-      "title": "Fugitive X-Force #1 Preview: Boom-Boom Inherits a Manhunt",
-      "link": "https://bleedingcool.com/comics/fugitive-x-force-1-preview-boom-boom-inherits-a-manhunt/",
-      "summary": "Boom-Boom takes command as X-Force is framed for a horrific crime in Fugitive X-Force #1. Domino searches for Cable when the series launches December 9.",
-      "source": "Bleeding Cool",
-      "topic": "Comics",
-      "date": "2026-12-06T22:06:09.000Z"
-    },
-    {
-      "title": "Kevin Godley: 10cc star and music video pioneer dies aged 81",
-      "link": "https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss",
-      "summary": "He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.",
+      "title": "Last chance to vote for World Sport Star of the Year - meet the contenders",
+      "link": "https://www.bbc.co.uk/sport/articles/cr8680ne7pj8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Six contenders have been shortlisted for the BBC's World Sport Star of the Year award, which will be presented on 13 December.",
       "source": "BBC News",
       "topic": "Top News",
-      "date": "2026-12-06T21:45:56.000Z"
+      "date": "2026-12-07T08:11:14.000Z"
+    },
+    {
+      "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died",
+      "link": "https://www.npr.org/2026/12/07/nx-s1-6067814/thomas-begay-navajo-code-talker-obit",
+      "summary": "Begay was among some 400 Navajo men recruited by the U.S. Marine Corps during World War II to learn a complex military code based on the then-unwritten Navajo language.",
+      "source": "NPR",
+      "topic": "Top News",
+      "date": "2026-12-07T07:28:30.000Z"
+    },
+    {
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious…",
+      "source": "The Hacker News",
+      "topic": "Cybersecurity",
+      "date": "2026-12-07T06:16:21.000Z"
+    },
+    {
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as…",
+      "source": "The Hacker News",
+      "topic": "Cybersecurity",
+      "date": "2026-12-07T05:42:14.000Z"
+    },
+    {
+      "title": "Disney Dreamlight Valley Brings Ohana Holidays on December 9",
+      "link": "https://bleedingcool.com/games/disney-dreamlight-valley-brings-ohana-holidays-on-december-9/",
+      "summary": "Disney Dreamlight Valley is celebrating the rest of 2026 with the Ohana Holidays update, bringing new content on December 9",
+      "source": "Bleeding Cool",
+      "topic": "Comics",
+      "date": "2026-12-07T05:42:10.000Z"
+    },
+    {
+      "title": "Open-Source Developer Threatens to Challenge Synaptics' Patents After Legal Threats Over DisplayLink Driver",
+      "link": "https://news.slashdot.org/story/26/12/07/0336256/open-source-developer-threatens-to-challenge-synaptics-patents-after-legal-threats-over-displaylink-driver?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "summary": "Phoronix complained in June that the original DisplayLink USB display adapters \"were great for working with an upstream, open-source driver,\" but the newer DisplayLink tech \"has been limited to an out-of-tree driver and…",
+      "source": "Slashdot",
+      "topic": "Technology",
+      "date": "2026-12-07T05:34:00.000Z"
+    },
+    {
+      "title": "Black Panther / Namor: Doomed #4 Preview: A Royal Rivalry",
+      "link": "https://bleedingcool.com/comics/black-panther-namor-doomed-4-preview-a-royal-rivalry/",
+      "summary": "Black Panther / Namor: Doomed #4 pushes T'Challa and Namor toward a deadly showdown as the Kingkiller turns her attention toward Doom's domain.",
+      "source": "Bleeding Cool",
+      "topic": "Comics",
+      "date": "2026-12-07T05:26:10.000Z"
+    },
+    {
+      "title": "Hello Kitty Island Adventure Launches Crystal Court Content Pack",
+      "link": "https://bleedingcool.com/games/hello-kitty-island-adventure-launches-crystal-court-content-pack/",
+      "summary": "Hello Kitty Island Adventure has released a new content pack for players to purchase, as they take players to the Crystal Court",
+      "source": "Bleeding Cool",
+      "topic": "Comics",
+      "date": "2026-12-07T04:42:09.000Z"
+    },
+    {
+      "title": "Final Fantasy Officially Returns to Midgar in New 2027 Release",
+      "link": "https://www.polygon.com/final-fantasy-7-revelation-midgar-2027/",
+      "summary": "The quest to save the planet comes full circle",
+      "source": "Polygon",
+      "topic": "Gaming",
+      "date": "2026-12-07T04:00:18.000Z"
+    },
+    {
+      "title": "5 Platformers with Virtually Perfect Movement Systems",
+      "link": "https://www.polygon.com/5-platformers-perfect-movement-systems/",
+      "summary": "These games fine-tune the art of jumping on blocks",
+      "source": "Polygon",
+      "topic": "Gaming",
+      "date": "2026-12-07T04:00:18.000Z"
+    },
+    {
+      "title": "Tracker Returns Jan. 17th with S04E10: Teaser; Reid on What's Ahead",
+      "link": "https://bleedingcool.com/tv/tracker-returns-jan-17th-with-s04e10-teaser-reid-on-whats-ahead/",
+      "summary": "Along with the teaser confirming that CBS's Tracker will be back on Jan. 17th with S04E10, Showrunner Elwood Reid teases what's to come.",
+      "source": "Bleeding Cool",
+      "topic": "Comics",
+      "date": "2026-12-07T03:52:08.000Z"
+    },
+    {
+      "title": "Halo Co-Creator Marcus Lehto Says He's Open to Helping Methodical Games With the Franchise's Next Chapter",
+      "link": "https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter",
+      "summary": "The next Halo game is being overseen by Xbox and Activision's Methodical Games, and franchise co-creator Marcus Lehto said he's willing to lend a hand if it wants the help.",
+      "source": "IGN",
+      "topic": "Gaming",
+      "date": "2026-12-07T03:51:13.000Z"
+    },
+    {
+      "title": "Michelle Yeoh Joins Where Winds Meet In An Upcoming Update",
+      "link": "https://bleedingcool.com/games/michelle-yeoh-joins-where-winds-meet-in-an-upcoming-update/",
+      "summary": "Nexon revealed that Oscar-winning actress Michelle Yeoh will join the game Where Winds Meet as part of a future update to the title",
+      "source": "Bleeding Cool",
+      "topic": "Comics",
+      "date": "2026-12-07T03:45:10.000Z"
+    },
+    {
+      "title": "The GI Joe Movie Reboot Officially Casts Its Duke",
+      "link": "https://www.polygon.com/gi-joe-movie-casting-danny-mcbride/",
+      "summary": "Danny McBride's live-action reboot of the GI Joe film franchise for Paramount has cast its Duke in Bradley Cooper.",
+      "source": "Polygon",
+      "topic": "Gaming",
+      "date": "2026-12-07T03:40:17.000Z"
+    },
+    {
+      "title": "Marvel’s Canadian X-Men Have a Long, Strange History, and It’s Time to Bring Them Back",
+      "link": "https://comicbook.com/comics/feature/marvels-canadian-x-men-have-a-long-strange-history-and-its-time-to-bring-them-back/",
+      "summary": "Image Courtesy of Marvel Comics Marvel Comics fans often argue about who the House of Ideas’ trilogy is, but I’m going to settle the argument forever – it’s the Avengers, the Fantastic Four, and the X-Men. These three…",
+      "source": "ComicBook.com",
+      "topic": "Comics",
+      "date": "2026-12-07T03:24:00.000Z"
+    },
+    {
+      "title": "5 Most Unwatchable Episodes of 'The X-Files'",
+      "link": "https://www.polygon.com/x-files-worst-episodes-ever/",
+      "summary": "While The X-Files was a landmark sci-fi show in the 1990s, it was not without some bad epsidoes. Here are the five worst.",
+      "source": "Polygon",
+      "topic": "Gaming",
+      "date": "2026-12-07T03:00:27.000Z"
+    },
+    {
+      "title": "America's NSA Considers Requiring Security Clearances For AI-powered Cryptography Work",
+      "link": "https://it.slashdot.org/story/26/12/07/0221239/americas-nsa-considers-requiring-security-clearances-for-ai-powered-cryptography-work?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "summary": "America's National Security Agency \"is weighing sweeping restrictions on AI-powered cryptography research by AI companies,\" reports Reuters, citing two people \"familiar with the matter\". The potential rules include…",
+      "source": "Slashdot",
+      "topic": "Technology",
+      "date": "2026-12-07T02:23:00.000Z"
+    },
+    {
+      "title": "Pokémon TCG Explores Uncharted Territory with First Official Valentine's Day Set",
+      "link": "https://www.polygon.com/pokemon-tcg-valentines-day-set-2027-cards/",
+      "summary": "A new Valentine's Day-themed Pokémon trading card game set is coming in 2027, according to a new report.",
+      "source": "Polygon",
+      "topic": "Gaming",
+      "date": "2026-12-07T02:15:17.000Z"
+    },
+    {
+      "title": "How Will We Understand AI-Generated Math Proofs?",
+      "link": "https://science.slashdot.org/story/26/12/07/011201/how-will-we-understand-ai-generated-math-proofs?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "summary": "What happens now that the Riemann hypothesis has allegedly been proven by Claude and Anthropic mathematics researcher Levent Alp&ouml;ge? Two academics writing in the Boston Review note that Alp&ouml;ge's proof — or…",
+      "source": "Slashdot",
+      "topic": "Technology",
+      "date": "2026-12-07T01:03:00.000Z"
+    },
+    {
+      "title": "Bombardier Business Jet Breaks the Sound Barrier, Earns Two Guinness Records",
+      "link": "https://tech.slashdot.org/story/26/12/06/2338245/bombardier-business-jet-breaks-the-sound-barrier-earns-two-guinness-records?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "summary": "Long-time Slashdot reader schwit1 shared this article from Motor Biscuit: Business jets are typically built to cruise just shy of the speed of sound. Bombardier's Global 8000 went further. During certification flights,…",
+      "source": "Slashdot",
+      "topic": "Technology",
+      "date": "2026-12-06T23:41:00.000Z"
     },
     {
       "title": "America's Solar Power, Wind, and Renewables Beat Growth in Nuclear, Coal and Natural Gas Plants By 10X",
@@ -74,92 +170,12 @@
       "date": "2026-12-06T21:43:00.000Z"
     },
     {
-      "title": "Apple TV’s Masterclass Satire Series Is So Good, Even Its Weakest Episode Is a Masterpiece",
-      "link": "https://www.polygon.com/apple-the-studio-missing-reel-worst-episode/",
-      "summary": "The Studio’s “The Missing Reel” turns Hollywood panic into sharp satire, showing why even the Apple TV comedy’s weakest episode is worth revisiting.",
-      "source": "Polygon",
-      "topic": "Gaming",
-      "date": "2026-12-06T21:00:18.000Z"
-    },
-    {
-      "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-      "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
-      "summary": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
-      "source": "NPR",
-      "topic": "Top News",
-      "date": "2026-12-06T20:46:57.000Z"
-    },
-    {
-      "title": "Slop Snaps?  One Publisher Uploaded Over 100 Titles to Canonical's Snap Store in One Month",
-      "link": "https://news.slashdot.org/story/26/12/06/205218/slop-snaps-one-publisher-uploaded-over-100-titles-to-canonicals-snap-store-in-one-month?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "summary": "Last month over 400 new titles from one account appeared in Canonical's Snap Store, the blog OMG Ubuntu reported: In a typical month, the snap store sees between 15-30 new app uploads (not updates) a day, based on a…",
-      "source": "Slashdot",
-      "topic": "Technology",
-      "date": "2026-12-06T20:07:00.000Z"
-    },
-    {
-      "title": "Violent Night 3’s Potential Setting Could Finally Reveal the Franchise’s Biggest Mystery",
-      "link": "https://www.polygon.com/violent-night-3-story-setting-teasers/",
-      "summary": "Stars David Harbour and Kristen Bell, director Tommy Wirkola, and the screenwriters of Violent Night 2 tease potential sequel plans",
-      "source": "Polygon",
-      "topic": "Gaming",
-      "date": "2026-12-06T20:00:17.000Z"
-    },
-    {
-      "title": "The Best Deals Today: Pragmata, AirPods Pro 3, Kirby and the World Beyond, and More",
-      "link": "https://www.ign.com/articles/best-deals-for-december-6-2026",
-      "summary": "Although Black Friday and Cyber Monday have passed, you can still find plenty of great deals this weekend. Today, you can save big on Pragmata, AirPods Pro 3, Onimusha: Way of the Sword, Metaphor: ReFantazio, and more.…",
-      "source": "IGN",
-      "topic": "Gaming",
-      "date": "2026-12-06T19:51:16.000Z"
-    },
-    {
-      "title": "New Switch 2 Game Finally Puts the Console’s Most Overlooked Feature to Use",
-      "link": "https://www.polygon.com/mouse-work-impressions-switch-2/",
-      "summary": "Mouse Work puts the Switch 2's mouse controls to the work in a fun, if mixed, multiplayer package.",
-      "source": "Polygon",
-      "topic": "Gaming",
-      "date": "2026-12-06T19:01:21.000Z"
-    },
-    {
-      "title": "28 Years Later, Paramount's Near-Perfect Sci-Fi Classic is Officially Free on Streaming",
-      "link": "https://www.polygon.com/star-trek-insurrection-underrated-next-generation-movie/",
-      "summary": "Star Trek: Insurrection is streaming free on Pluto TV. Here's why this underrated TNG movie deserves another look.",
-      "source": "Polygon",
-      "topic": "Gaming",
-      "date": "2026-12-06T18:00:19.000Z"
-    },
-    {
-      "title": "Nvidia 'Core' Partner Is Part-owned By China, Has Links to Its Military",
-      "link": "https://hardware.slashdot.org/story/26/12/05/2118251/nvidia-core-partner-is-part-owned-by-china-has-links-to-its-military?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "summary": "CBS News reports: One of Nvidia's self-described \"core strategic partners\" in Southeast Asia is partly owned by the Chinese government, has links to the Chinese military and works with four blacklisted Chinese entities,…",
-      "source": "Slashdot",
-      "topic": "Technology",
-      "date": "2026-12-06T17:34:00.000Z"
-    },
-    {
       "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
       "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
       "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
       "source": "Ars Technica",
       "topic": "Technology",
       "date": "2026-12-06T17:29:12.000Z"
-    },
-    {
-      "title": "Cop Pulled Over a Mom And Two Teens At Gunpoint After Another Mistaken Flock Alert",
-      "link": "https://yro.slashdot.org/story/26/12/06/0424218/cop-pulled-over-a-mom-and-two-teens-at-gunpoint-after-another-mistaken-flock-alert?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "summary": "An anonymous reader shares a news report from Thursday about a September incident in Colorado: A Gunnison police officer followed a mother and two teenagers through town after a false Flock license plate camera alert,…",
-      "source": "Slashdot",
-      "topic": "Technology",
-      "date": "2026-12-06T16:34:00.000Z"
-    },
-    {
-      "title": "Bitcoin Drops 26% For the Week. Was Warren Buffet Right?",
-      "link": "https://slashdot.org/story/26/12/06/0722227/bitcoin-drops-26-for-the-week-was-warren-buffet-right?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "summary": "Bitcoin dropped over 26% in the last five days (as of midnight Saturday) — though for the previous 24 hours it's since risen over 8%. The swings left investors wonder what's going to happen next. \"Four bitcoin wallets…",
-      "source": "Slashdot",
-      "topic": "Technology",
-      "date": "2026-12-06T15:24:00.000Z"
     },
     {
       "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
@@ -192,22 +208,6 @@
       "source": "The Hacker News",
       "topic": "Cybersecurity",
       "date": "2026-12-05T11:16:48.000Z"
-    },
-    {
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by…",
-      "source": "The Hacker News",
-      "topic": "Cybersecurity",
-      "date": "2026-12-05T11:04:59.000Z"
-    },
-    {
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital…",
-      "source": "The Hacker News",
-      "topic": "Cybersecurity",
-      "date": "2026-12-05T05:55:22.000Z"
     },
     {
       "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
