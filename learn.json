@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-06T05:39:26-06:00",
+  "updated": "2026-12-07T05:31:44-06:00",
   "articles": [
+    {
+      "date": "2026-12-07",
+      "title": "The Self-Feeding Flame: How a Candle Really Works",
+      "category": "How It's Made",
+      "paragraphs": [
+        "Here is a small magic trick you can perform with a match: a candle keeps itself burning, and it even learned to trim its own wick. Behind that quiet glow is a neat bit of chemistry that people have been refining for over two thousand years.",
+        "The process is a loop. When you light the wick, the heat melts a little wax, which climbs up the wick by capillary action. At the top, the wax vaporizes and combines with oxygen in the air to make a flame. That flame melts more wax, and the cycle continues until the candle runs out of fuel. Commercial wicks are made of braided cotton, and if the wick pulls up wax too eagerly, the molten wax streams down the side of the candle.",
+        "What the candle was made of used to be a matter of money. Beeswax burned cleanly without a smoky flame or bad smell, but it was expensive, so it belonged to the wealthy and the churches. Everyone else made do with tallow, a cheaper fat that was less pleasant to live with. In medieval times, chandlers sometimes went from house to house making candles from kitchen fats that families had saved for the purpose.",
+        "The 19th century changed everything. Older wicks charred instead of burning, so people had to keep trimming them with scissors or snuffers. In 1825, a French candle maker named Cambacérès introduced a plaited wick soaked in mineral salts that curls toward the edge of the flame and gets incinerated, trimming itself. In 1834, Joseph Morgan patented a machine that ejected molded candles as they solidified, producing about 1,500 candles per hour. Then James Young worked out how to distill paraffin wax from coal and oil shales, giving the world inexpensive, high-quality candles. Today most candles are made from paraffin, a byproduct of petroleum refining.",
+        "Candles have also worked as clocks, with hour marks printed along the wax. And as for scale, a party in Dresden in 1779 was said to have been lit by 14,000 candles. That is quite a lot of wicks to keep trimmed."
+      ],
+      "words": 349,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Candle",
+        "requested": "Candle",
+        "url": "https://en.wikipedia.org/wiki/Candle",
+        "pageid": 44017,
+        "revid": 1386051323,
+        "revision_time": "2026-11-16T16:58:26Z"
+      }
+    },
     {
       "date": "2026-12-06",
       "title": "The Pig That Nearly Started a War Between Two Empires",
