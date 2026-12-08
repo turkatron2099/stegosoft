@@ -138,32 +138,65 @@
     olderBtn.disabled = index === articles.length - 1;
 
     for (const link of archiveList.querySelectorAll("a")) {
-      link.setAttribute("aria-current", link.dataset.date === a.date ? "true" : "false");
+      const isCurrent = link.dataset.date === a.date;
+      link.setAttribute("aria-current", isCurrent ? "true" : "false");
+      // Unfold the month that holds the article being read.
+      const group = link.closest("details");
+      if (isCurrent && group) group.open = true;
     }
     document.title = index === 0 ? "Learn Something — Thagobyte" : `${a.title} — Learn Something — Thagobyte`;
   }
 
+  const monthFmt = new Intl.DateTimeFormat("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
+
+  function archiveItem(a) {
+    const li = document.createElement("li");
+    const link = document.createElement("a");
+    link.href = `#${a.date}`;
+    link.dataset.date = a.date;
+    const date = document.createElement("span");
+    date.className = "ls-archive-date";
+    date.textContent = formatDate(a.date, shortFmt);
+    const title = document.createElement("span");
+    title.className = "ls-archive-title";
+    title.textContent = a.title;
+    link.append(date, title);
+    if (a.category) {
+      const cat = document.createElement("span");
+      cat.className = "ls-archive-cat";
+      cat.textContent = a.category;
+      link.append(cat);
+    }
+    li.append(link);
+    return li;
+  }
+
+  // The newest month is listed openly; each older month is folded into its
+  // own expandable <details> group.
   function buildArchive() {
-    archiveList.replaceChildren(...articles.map((a) => {
-      const li = document.createElement("li");
-      const link = document.createElement("a");
-      link.href = `#${a.date}`;
-      link.dataset.date = a.date;
-      const date = document.createElement("span");
-      date.className = "ls-archive-date";
-      date.textContent = formatDate(a.date, shortFmt);
-      const title = document.createElement("span");
-      title.className = "ls-archive-title";
-      title.textContent = a.title;
-      link.append(date, title);
-      if (a.category) {
-        const cat = document.createElement("span");
-        cat.className = "ls-archive-cat";
-        cat.textContent = a.category;
-        link.append(cat);
-      }
-      li.append(link);
-      return li;
+    const months = [];
+    for (const a of articles) {
+      const key = a.date.slice(0, 7);
+      const last = months[months.length - 1];
+      if (last && last.key === key) last.items.push(a);
+      else months.push({ key, items: [a] });
+    }
+    archiveList.replaceChildren(...months.map((m, i) => {
+      const list = document.createElement("ol");
+      list.className = "ls-archive-list";
+      list.append(...m.items.map(archiveItem));
+      if (i === 0) return list;
+      const group = document.createElement("details");
+      group.className = "ls-month";
+      const summary = document.createElement("summary");
+      const label = document.createElement("span");
+      label.textContent = formatDate(m.key + "-01", monthFmt);
+      const count = document.createElement("span");
+      count.className = "ls-month-count";
+      count.textContent = `${m.items.length} article${m.items.length === 1 ? "" : "s"}`;
+      summary.append(label, count);
+      group.append(summary, list);
+      return group;
     }));
     archiveSection.hidden = articles.length < 2;
   }
