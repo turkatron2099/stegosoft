@@ -80,6 +80,7 @@ Write one article of 300 to 400 words that someone can read in one to two minute
 - 3 to 6 paragraphs of plain prose. No headings, lists, markdown, HTML, URLs, emoji or citations like [1].
 - Paragraphs are separated by a blank line (two newline characters).
 - Write in a warm, clear, slightly playful voice. American English.
+- Write era dates as BC and AD, never BCE or CE, even if the reference text uses BCE/CE (for example "500 BC", "AD 79").
 
 Reply with exactly one JSON object and nothing else (no code fences, no commentary). It must have exactly these four keys, all required, including source_title:
 {"source_title": "<the exact source article title you were given>", "category": "<the category you were given>", "title": "a short catchy headline, under 80 characters", "body": "the article, paragraphs separated by \\n\\n"}"""
