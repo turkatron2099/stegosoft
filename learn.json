@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-07T05:31:44-06:00",
+  "updated": "2026-12-08T05:35:52-06:00",
   "articles": [
+    {
+      "date": "2026-12-08",
+      "title": "Sake Isn't Wine: The Surprising Story of Japan's National Drink",
+      "category": "Food and Drink",
+      "paragraphs": [
+        "Call sake \"rice wine\" at a dinner party and someone might gently correct you, because it behaves a lot more like beer. Sake is made from rice that has been polished to remove the bran, and its brewing relies on turning starch into sugar and then into alcohol. Wine skips that step, since grapes already carry their own sugar.",
+        "Here is where sake gets clever. In beer, the starch-to-sugar and sugar-to-alcohol steps happen one after the other. In sake, both happen at the same time, in a process called multiple parallel fermentation. The result is a stronger drink: undiluted sake runs 18 to 20 percent alcohol, though brewers usually add some water before bottling. Beer mostly sits at 3 to 9 percent, and wine at 9 to 16.",
+        "The story stretches back a long way. Fermenting rice into alcohol reached Japan from China around 500 BCE, and a 3rd-century Chinese text describes the Japanese drinking and dancing. True sake, made with rice, water, and a fungus called koji, probably appeared in the Nara period. For about 500 years starting in the 10th century, Buddhist temples and Shinto shrines were the main centers of production. One temple, Shōryaku-ji, devised methods in the 1400s that are still the backbone of brewing today, including pasteurization and three-stage fermentation.",
+        "Later, money shaped the drink. In the Edo period, brewers moved to the coastal Nada-Gogō area to ship sake to the booming city of Edo, and 80 percent of the sake drunk there came from Nada-Gogō. By 1899, liquor taxes made up 38.8 percent of national tax revenue, more than the land tax. The government banned home brewing, and it even pushed enamel tanks over wooden tubs partly because wood lets about 3 percent of the sake evaporate before it can be taxed.",
+        "War brought stranger experiments. During World War II rice shortages, brewers stretched small amounts of rice mash with distilled alcohol and glucose, boosting yields by as much as four times. A few breweries even produced \"sake\" that contained no rice at all."
+      ],
+      "words": 340,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Sake",
+        "requested": "Sake",
+        "url": "https://en.wikipedia.org/wiki/Sake",
+        "pageid": 28500,
+        "revid": 1389707120,
+        "revision_time": "2026-12-05T05:35:36Z"
+      }
+    },
     {
       "date": "2026-12-07",
       "title": "The Self-Feeding Flame: How a Candle Really Works",
