@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-08T05:35:52-06:00",
+  "updated": "2026-12-09T05:33:44-06:00",
   "articles": [
+    {
+      "date": "2026-12-09",
+      "title": "Fireflies: Glowing Warnings, Love Notes, and a Deadly Trick",
+      "category": "Nature",
+      "paragraphs": [
+        "Every summer evening, a tiny beetle lights up the dark, and it turns out the glow began as a warning label. Fireflies, also called lightning bugs or glowworms, belong to a family of soft-bodied beetles with more than 2,400 described species. Light production is thought to have started as a signal that the larvae taste bad. Later, that handy glow was recruited for a second job: finding a mate.",
+        "The light itself is a chemical trick called bioluminescence. A firefly makes an enzyme called luciferase, which acts on a compound called luciferin. Add magnesium ions, ATP, and oxygen, and out comes light. It is a \"cold light,\" with no infrared or ultraviolet, and it can look yellow, green, or pale red. All fireflies glow as larvae, but only some species keep glowing as adults.",
+        "For those that do, flash patterns work like a secret handshake. Males fly around flashing, and females of the same species answer back. Differences in timing, duration, color, and even whether the male climbs or dives help fireflies find the right partner. Some species go further and synchronize. Along river banks in the Malaysian jungles, fireflies flash together with remarkable precision, and each June near Elkmont, Tennessee, in the Great Smoky Mountains, visitors gather for one of the most famous displays of blinking in unison in the United States.",
+        "Not every firefly plays fair. Female Photuris fireflies copy the flash patterns of the smaller Photinus beetles, lure in hopeful males, and eat them. The meal gives them lucibufagins, toxic defensive chemicals that make them distasteful to predators.",
+        "Sadly, fireflies are thought to be declining worldwide. Habitat loss, pesticides, and light pollution all threaten them, and artificial light at night can scramble their courtship signals. Researchers recommend limiting night lighting, restoring habitat, and cutting unnecessary pesticide use.",
+        "And here is the delightful twist: some adult fireflies, like the European glow-worm, have no mouth at all. They emerge only to mate and lay eggs before dying, which makes every flash a very short, very bright love letter."
+      ],
+      "words": 339,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Firefly",
+        "requested": "Firefly",
+        "url": "https://en.wikipedia.org/wiki/Firefly",
+        "pageid": 60996,
+        "revid": 1388256220,
+        "revision_time": "2026-11-27T08:18:29Z"
+      }
+    },
     {
       "date": "2026-12-08",
       "title": "Sake Isn't Wine: The Surprising Story of Japan's National Drink",
