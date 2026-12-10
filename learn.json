@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-09T05:33:44-06:00",
+  "updated": "2026-12-10T05:40:54-06:00",
   "articles": [
+    {
+      "date": "2026-12-10",
+      "title": "The Girl With the Pearl Earring Who Was Bought for Pocket Change",
+      "category": "Art and Music",
+      "paragraphs": [
+        "She is one of the most recognizable faces in the art world, yet in 1881 she sold at auction in The Hague for just two guilders plus thirty cents in buyer's premium. That works out to roughly 24 euros in 2015 money. The painting was Johannes Vermeer's Girl with a Pearl Earring, and at the time it was in rough shape, with parts of its paint layer coming loose.",
+        "The buyer, Arnoldus Andries des Tombe, had no heirs, so he left the painting to the Mauritshuis museum in 1902, where it still lives. It has had some adventures along the way. During the Nazi occupation of the Netherlands, it was hidden for two years in a bombproof bunker just below the museum, then moved to the St. Pietersberg caves near Maastricht until the country was liberated in May 1945.",
+        "The girl herself is a mystery. The work is a tronie, a 17th-century Dutch term for a \"head\" that was not meant to be a portrait. Some writers thought she was Vermeer's eldest daughter, Maria, though other art historians dismiss that idea. Andrew Graham-Dixon suggests she was Magdalena, the 12-year-old daughter of Vermeer's chief patron, possibly painted to mark her baptism.",
+        "The painting has also gone by many names. After the bequest, it was called Girl with a Turban, and in English it was often just Head of a Young Girl. Its current title only took hold toward the end of the 20th century.",
+        "In 2018, scientists spent two weeks examining the painting inside a glass workshop in the museum while the public watched. They found delicate eyelashes and a green curtain behind her head, where people had long seen only a flat dark background. Two pigments in that green glaze, indigo and weld, have faded over time. The findings suggested Vermeer was painting a real person in a real space.",
+        "As for that famous pearl, it may be an illusion. It has no contour and no hook to hang it from her ear. One astrophysicist even argued it looks more like polished tin than a pearl. The most famous gem in Dutch painting might not be a pearl at all."
+      ],
+      "words": 360,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Girl with a Pearl Earring",
+        "requested": "Girl with a Pearl Earring",
+        "url": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring",
+        "pageid": 5959714,
+        "revid": 1385031444,
+        "revision_time": "2026-11-11T14:20:12Z"
+      }
+    },
     {
       "date": "2026-12-09",
       "title": "Fireflies: Glowing Warnings, Love Notes, and a Deadly Trick",
