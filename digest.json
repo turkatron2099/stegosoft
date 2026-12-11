@@ -1,221 +1,237 @@
 {
-  "generatedAt": "2026-12-10T08:51:06.857Z",
+  "generatedAt": "2026-12-11T05:54:50.154Z",
   "items": [
     {
-      "title": "Can Avengers: Doomsday Fix the MCU’s Fantastic Four Problem?",
-      "link": "https://comicbook.com/movies/feature/can-avengers-doomsday-fix-the-mcus-fantastic-four-problem/",
-      "summary": "Few Marvel icons have had the same wild cinematic history as the Fantastic Four. Prior to the Marvel movie explosion that started with 1998’s Blade and carried through into the 2010s, heroes like Captain America, the…",
-      "source": "ComicBook.com",
+      "title": "Our Dexter: Resurrection Late-Night Preview: Tonight, It's \"Game On!\"",
+      "link": "https://bleedingcool.com/tv/our-dexter-resurrection-late-night-preview-tonight-its-game-on/",
+      "summary": "Dexter steps up to take down the Five Borough Killer in Dexter: Resurrection S02E07: \"Game On.\" Here's a look at our late-night preview...",
+      "source": "Bleeding Cool",
       "topic": "Comics",
-      "date": "2026-12-10T08:40:00.000Z"
+      "date": "2026-12-11T05:37:09.000Z"
     },
     {
-      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-      "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
-      "summary": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
+      "title": "TGA Making Doja Cat Announce a 'GTA 6' Award Was Kinda Cruel",
+      "link": "https://www.polygon.com/doja-cat-the-game-awards-gta-6/",
+      "summary": "Doja Cat had to give Rockstar props for its musical decisions in GTA 6, which is awkward for an unexpected reason",
+      "source": "Polygon",
+      "topic": "Gaming",
+      "date": "2026-12-11T05:31:17.000Z"
+    },
+    {
+      "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "summary": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
       "source": "BBC News",
       "topic": "Top News",
-      "date": "2026-12-10T08:18:07.000Z"
+      "date": "2026-12-11T05:24:33.000Z"
     },
     {
-      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-      "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-      "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have…",
+      "title": "Marvel Rivals Drops Season 11.5 While Revealing Doom For Season 12",
+      "link": "https://bleedingcool.com/games/marvel-rivals-drops-season-11-5-while-revealing-doom-for-season-12/",
+      "summary": "Marvel Rivals is adding Dracula in Season 11.5 this winter and has revealed Doctor Doom's epic arrival for Season 12.",
+      "source": "Bleeding Cool",
+      "topic": "Comics",
+      "date": "2026-12-11T05:12:10.000Z"
+    },
+    {
+      "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+      "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1),…",
       "source": "The Hacker News",
       "topic": "Cybersecurity",
-      "date": "2026-12-10T07:27:01.000Z"
+      "date": "2026-12-11T05:03:54.000Z"
     },
     {
-      "title": "Napoleon's sword outlived his empire. Now it could fetch millions",
-      "link": "https://www.npr.org/2026/12/10/nx-s1-6071489/napoleon-sword-auction-paris",
-      "summary": "The gold-decorated saber accompanied the feared French general into the Battle of Marengo. The buyer will get a piece of the legend, with one condition: it cannot permanently leave the country.",
+      "title": "25 Years Later, Tom Cruise’s Strangest Sci-Fi Thriller Still Feels Like a Fever Dream",
+      "link": "https://www.polygon.com/vanilla-sky-tom-cruise-25-years/",
+      "summary": "Tom Cruise's strangest thriller turns 25, and its surreal vision of an empty New York feels more haunting than ever.",
+      "source": "Polygon",
+      "topic": "Gaming",
+      "date": "2026-12-11T05:00:17.000Z"
+    },
+    {
+      "title": "Marvel Just Officially Revealed Wolverine & Deadpool For Doomsday, But In The Most Confusing Way Possible",
+      "link": "https://comicbook.com/movies/news/marvel-just-officially-revealed-wolverine-deadpool-for-doomsday-but-in-the-most-confusing-way-possible/",
+      "summary": "Marvel Studios Avengers: Doomsday still has so many hidden character surprises left to reveal – and we know this because directors Joe and Anthony Russo have told us so! There are a lot of guesses out there about which…",
+      "source": "ComicBook.com",
+      "topic": "Comics",
+      "date": "2026-12-11T04:53:06.000Z"
+    },
+    {
+      "title": "Yellowjackets: Late-Night: Here's Your S04E04: \"Burnout\" Preview",
+      "link": "https://bleedingcool.com/tv/yellowjackets-late-night-heres-your-s04e04-burnout-preview/",
+      "summary": "We've got your late-night preview for the next episode of Paramount+ with Showtime's Yellowjackets, S04E04: \"Burnout\" (\"Feed on the Weak\").",
+      "source": "Bleeding Cool",
+      "topic": "Comics",
+      "date": "2026-12-11T04:37:09.000Z"
+    },
+    {
+      "title": "‘People Still Want Great Single-Player Experiences’ Says Rockstar’s Rob Nelson as GTA 6 Wins GOTY at The Game Awards 2026",
+      "link": "https://www.ign.com/articles/people-still-want-great-single-player-experiences-says-rockstars-rob-nelson-as-gta-6-wins-goty-at-the-game-awards-2026",
+      "summary": "Grand Theft Auto 6 has won Game of the Year at The Game Awards 2026.",
+      "source": "IGN",
+      "topic": "Gaming",
+      "date": "2026-12-11T04:34:51.000Z"
+    },
+    {
+      "title": "Ace Attorney 7 Is Real, and It Just Got a Teaser Trailer at The Game Awards",
+      "link": "https://www.polygon.com/ace-attorney-7-next-chapter-trailer-game-awards/",
+      "summary": "Capcom's legal-eagle adventure series will return after a very long absence with Ace Attorney: Next Chapter",
+      "source": "Polygon",
+      "topic": "Gaming",
+      "date": "2026-12-11T04:34:13.000Z"
+    },
+    {
+      "title": "The Game Awards 2026: Everything Announced",
+      "link": "https://www.ign.com/articles/the-game-awards-2026-everything-announced",
+      "summary": "Here's everything that was announced and revealed at The Game Awards 2026, including The Witcher 4, the Star Wars: Knights of the Old Republic Remake, BioShock Memento Mori, Judas, Injustice 3, God of War Laufey, Final…",
+      "source": "IGN",
+      "topic": "Gaming",
+      "date": "2026-12-11T04:26:12.000Z"
+    },
+    {
+      "title": "The Game Awards 2026 Winners: The Full List",
+      "link": "https://www.ign.com/articles/the-game-awards-2026-winners-the-full-list",
+      "summary": "Amid the world premieres, surprise announcements and feverish speculation about which long-dormant franchises might be resurrected, it’s easy to forget that The Game Awards is, in fact, an awards show. As well as…",
+      "source": "IGN",
+      "topic": "Gaming",
+      "date": "2026-12-11T04:19:54.000Z"
+    },
+    {
+      "title": "Secret Level Season 2 Summer 2027: Brawl Stars, Halo, Warhammer & More",
+      "link": "https://bleedingcool.com/tv/secret-level-season-2-summer-2027-brawl-stars-halo-warhammer-more/",
+      "summary": "Set for Summer 2027, Prime Video's Secret Level Season 2 spotlights Brawl Stars, Centipede, Halo, Metal Slug, Warcraft, Warhammer, and more.",
+      "source": "Bleeding Cool",
+      "topic": "Comics",
+      "date": "2026-12-11T04:12:07.000Z"
+    },
+    {
+      "title": "Star Wars: Knights of the Old Republic Trailer Officially Revealed",
+      "link": "https://comicbook.com/gaming/news/star-wars-knights-of-the-old-republic-trailer-officially-revealed/",
+      "summary": "An official reveal of Saber Interactive’s much-anticipated Star Wars: Knights of the Old Republic remake has been rumored to surface in recent weeks. Just a day before the official reveal at The Game Awards, the trailer…",
+      "source": "ComicBook.com",
+      "topic": "Comics",
+      "date": "2026-12-11T04:03:21.000Z"
+    },
+    {
+      "title": "NIH Director Says 'Havana Syndrome' Research Was Manipulated",
+      "link": "https://science.slashdot.org/story/26/12/10/2322243/nih-director-says-havana-syndrome-research-was-manipulated?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "summary": "An anonymous reader quotes a report from Politico: The director of the National Institutes of Health said Wednesday that its research into the mysterious illnesses known as Havana syndrome was manipulated by parts of…",
+      "source": "Slashdot",
+      "topic": "Technology",
+      "date": "2026-12-11T03:30:00.000Z"
+    },
+    {
+      "title": "Jensen Huang Pledges to Remake Chip Business to Prevent Smuggling",
+      "link": "https://yro.slashdot.org/story/26/12/10/2333224/jensen-huang-pledges-to-remake-chip-business-to-prevent-smuggling?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "summary": "Nvidia CEO Jensen Huang told the House Intelligence Committee on Thursday that the company plans to overhaul its overseas business model to prevent chip smuggling, replacing outright chip sales to foreign intermediaries…",
+      "source": "Slashdot",
+      "topic": "Technology",
+      "date": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "title": "GitHub Sponsors Bug Mistook Donations For Processing Fees For Over Two Years",
+      "link": "https://news.slashdot.org/story/26/12/10/2138228/github-sponsors-bug-mistook-donations-for-processing-fees-for-over-two-years?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "summary": "Ancient Slashdot reader ewhac writes: A thread on Mastodon is revealing that Microsoft may have been appropriating up to 100% of one-time sponsorship donations as \"fees.\" GitHub's claimed fee for processing one-time…",
+      "source": "Slashdot",
+      "topic": "Technology",
+      "date": "2026-12-10T23:00:00.000Z"
+    },
+    {
+      "title": "A Birmingham exhibit highlights the 'sacred' U.S. history that exists beyond museums",
+      "link": "https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham",
+      "summary": "The creator of an outdoor art exhibit in Birmingham, Ala., wants the public to think about what historical sites — even those that seem ordinary — are worth preserving.",
       "source": "NPR",
       "topic": "Top News",
-      "date": "2026-12-10T07:13:14.000Z"
+      "date": "2026-12-10T22:40:57.000Z"
     },
     {
-      "title": "NASA's Mars Odyssey Orbiter Ends 25-Year Mission",
-      "link": "https://science.slashdot.org/story/26/12/10/0449202/nasas-mars-odyssey-orbiter-ends-25-year-mission?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "summary": "NASA has ended its Mars Odyssey mission after more than 25 years in orbit around the Red Planet. \"On Dec. 6, the team observed a pressure drop in the spacecraft's propellant tanks that was expected to occur when they…",
-      "source": "Slashdot",
-      "topic": "Technology",
-      "date": "2026-12-10T07:00:00.000Z"
-    },
-    {
-      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-      "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-      "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an…",
-      "source": "The Hacker News",
-      "topic": "Cybersecurity",
-      "date": "2026-12-10T06:41:22.000Z"
-    },
-    {
-      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-      "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-      "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3…",
-      "source": "The Hacker News",
-      "topic": "Cybersecurity",
-      "date": "2026-12-10T06:25:53.000Z"
-    },
-    {
-      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-      "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score:…",
-      "source": "The Hacker News",
-      "topic": "Cybersecurity",
-      "date": "2026-12-10T06:20:08.000Z"
-    },
-    {
-      "title": "Everything From Day of the Devs: Game Awards Digital Showcase 2026",
-      "link": "https://bleedingcool.com/games/everything-from-day-of-the-devs-game-awards-digital-showcase-2026/",
-      "summary": "Day of the Devs: The Game Awards Digital Showcase 2026 took place today, revealing updates and world premieres for over 20 titles.",
-      "source": "Bleeding Cool",
-      "topic": "Comics",
-      "date": "2026-12-10T05:19:10.000Z"
-    },
-    {
-      "title": "Batman: The Dark Knight Returns, Sin City, and 5 Other Essential Frank Miller Comics",
-      "link": "https://www.polygon.com/frank-miller-best-comics/",
-      "summary": "Ninjas, Amazons, samurai and a guy named Marv",
-      "source": "Polygon",
-      "topic": "Gaming",
-      "date": "2026-12-10T05:00:17.000Z"
-    },
-    {
-      "title": "SNL Cast & Host Robert De Niro Check In From Wednesday Night Read-Thru",
-      "link": "https://bleedingcool.com/tv/snl-cast-host-robert-de-niro-check-in-from-wednesday-night-read-thru/",
-      "summary": "Check out NBC's Saturday Night Live host Robert De Niro and the SNL cast checking in on Wednesday night from the read-thru for this weekend.",
-      "source": "Bleeding Cool",
-      "topic": "Comics",
-      "date": "2026-12-10T03:35:09.000Z"
-    },
-    {
-      "title": "Amazon TV Exec Just Gave a Telling Answer to Possibility of James Bond Franchise Spinoff Shows on Prime Video",
-      "link": "https://comicbook.com/movies/news/amazon-tv-exec-just-gave-a-telling-answer-to-possibility-of-james-bond-franchise-spinoff-shows-on-prime-video/",
-      "summary": "The James Bond franchise is entering a whole new era, as Amazon has acquired 007 along with MGM, and will be rebooting things (again) with the upcoming Bond 26. Dune trilogy director Denis Villenueve is stepping into…",
-      "source": "ComicBook.com",
-      "topic": "Comics",
-      "date": "2026-12-10T03:31:14.000Z"
-    },
-    {
-      "title": "Italy Strikes Deal With NASA To Build First Home For Humans On the Moon",
-      "link": "https://science.slashdot.org/story/26/12/10/0049245/italy-strikes-deal-with-nasa-to-build-first-home-for-humans-on-the-moon?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "summary": "An anonymous reader quotes a report from The Guardian: Italy has struck a deal with the US to build the first home for humans on the moon -- a move the Italian prime minister, Giorgia Meloni, hailed as a \"significant…",
-      "source": "Slashdot",
-      "topic": "Technology",
-      "date": "2026-12-10T03:30:00.000Z"
-    },
-    {
-      "title": "44 Years Later, Arnold Schwarzenegger’s Mighty Conan the Barbarian Weapon Has Sold for a Price That was Savage on the Wallet",
-      "link": "https://comicbook.com/collectibles/news/44-years-later-arnold-schwarzeneggers-mighty-conan-the-barbarian-weapon-has-sold-for-a-price-that-was-savage-on-the-wallet/",
-      "summary": "Courtesy of Universal Pictures Over the last half century there have been many fantasy movies that have taken audiences into incredible worlds of heroes, villains, monsters and sweeping landscapes. Back in 1982, one…",
-      "source": "ComicBook.com",
-      "topic": "Comics",
-      "date": "2026-12-10T03:30:00.000Z"
-    },
-    {
-      "title": "FOX News: Avengers: Doomsday Star Compares AOC & Mamdani to WWII Evil",
-      "link": "https://bleedingcool.com/tv/fox-news-avengers-doomsday-star-compares-aoc-mamdani-to-wwii-evil/",
-      "summary": "Kelsey Grammer promoted Avengers: Doomsday... by going on FOX News to insult Rep. Alexandria Ocasio-Cortez and NYC Mayor Zohran Mamdani?!?",
-      "source": "Bleeding Cool",
-      "topic": "Comics",
-      "date": "2026-12-10T03:10:10.000Z"
-    },
-    {
-      "title": "10 Most Iconic Green Cards in Magic: The Gathering History",
-      "link": "https://www.polygon.com/mtg-best-green-cards-magic-the-gathering/",
-      "summary": "From sneaky combat tricks to board-shattering beasts, these 10 quintessential green cards show off Magic at its wildest.",
-      "source": "Polygon",
-      "topic": "Gaming",
-      "date": "2026-12-10T01:00:17.000Z"
-    },
-    {
-      "title": "The moment Mandy went viral... - GTA 6",
-      "link": "https://www.polygon.com/video/the-moment-mandy-went-viral-gta-6/",
-      "summary": "What's the magic behind Mandy? Just ask her voice actress, Lexi Shoaibi!",
-      "source": "Polygon",
-      "topic": "Gaming",
-      "date": "2026-12-10T00:22:55.000Z"
-    },
-    {
-      "title": "Yogurt Returns In 'Spaceballs: The New One' Teaser Trailer",
-      "link": "https://entertainment.slashdot.org/story/26/12/09/2238201/yogurt-returns-in-spaceballs-the-new-one-teaser-trailer?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "summary": "A new teaser trailer for Spaceballs: The New One, the sequel to Mel Brooks' 1987 cult classic, is out and features the return of Rick Moranis as Dark Helmet alongside original cast members Bill Pullman, Daphne Zuniga…",
-      "source": "Slashdot",
-      "topic": "Technology",
-      "date": "2026-12-10T00:00:00.000Z"
-    },
-    {
-      "title": "Inscryption Creator Reveals Spiritual Sequel Steam Release in April 2027",
-      "link": "https://www.polygon.com/inscryption-sequel-pony-island-2-release-date-2027/",
-      "summary": "Inscryption creator Daniel Mullins reveals new details on spiritual sequel Pony Island 2: Panda Circus at Day of the Devs.",
-      "source": "Polygon",
-      "topic": "Gaming",
-      "date": "2026-12-09T23:20:41.000Z"
-    },
-    {
-      "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
-      "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
-      "summary": "\"There is a time for many words, and there is also a time for sleep.\"",
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
       "source": "Ars Technica",
       "topic": "Technology",
-      "date": "2026-12-09T23:04:03.000Z"
+      "date": "2026-12-10T22:31:22.000Z"
     },
     {
-      "title": "Photographer Who Captured Windows XP's Iconic 'Bliss' Wallpaper Has Died",
-      "link": "https://tech.slashdot.org/story/26/12/09/2148242/photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "summary": "Charles \"Chuck\" O'Rear, the photographer who captured Windows XP's iconic \"Bliss\" wallpaper, died on November 17 at the age of 84 following a battle with cancer. Some consider \"Bliss\" the most-viewed photograph of all…",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "link": "https://it.slashdot.org/story/26/12/10/2039218/microsoft-patches-1300-flaws-warns-of-exchange-zero-day?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "summary": "Microsoft's final Patch Tuesday of 2026 addressed 1,326 security vulnerabilities, including 105 rated critical. Microsoft also warned of an actively exploited, unpatched Outlook Web Access zero-day (CVE-2026-145693)…",
       "source": "Slashdot",
       "topic": "Technology",
-      "date": "2026-12-09T23:00:00.000Z"
+      "date": "2026-12-10T22:00:00.000Z"
     },
     {
-      "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
-      "summary": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
+      "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+      "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+      "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
       "source": "Dark Reading",
       "topic": "Cybersecurity",
-      "date": "2026-12-09T22:52:05.000Z"
+      "date": "2026-12-10T21:43:49.000Z"
     },
     {
-      "title": "Microsoft finally addresses years of complaints about Windows Search",
-      "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
-      "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
       "source": "Ars Technica",
       "topic": "Technology",
-      "date": "2026-12-09T22:18:23.000Z"
+      "date": "2026-12-10T21:02:53.000Z"
     },
     {
-      "title": "All outfits and how to unlock them in Pokémon Pokopia",
-      "link": "https://www.polygon.com/pokemon-pokopia-outfits-cosmetics-hair-unlock-locations/",
-      "summary": "If you want to fancy up your Ditto in Pokopia, here's where you can find the outfits and hairstyles around the island.",
-      "source": "Polygon",
-      "topic": "Gaming",
-      "date": "2026-12-09T22:01:19.000Z"
-    },
-    {
-      "title": "Goodbye Star Wars, the Greatest Sci-Fi Trilogy of All Time Has Officially Arrived",
-      "link": "https://www.polygon.com/dune-part-3-review/",
-      "summary": "Denis Villeneuve liberally adapts Frank Herbert's Dune: Messiah into a timely and awe-inspiring cinematic masterpiece with Dune: Part Three",
-      "source": "Polygon",
-      "topic": "Gaming",
-      "date": "2026-12-09T22:00:18.000Z"
-    },
-    {
-      "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-      "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
+      "title": "Who Knew DNA Could Secure Data Storage?",
+      "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
+      "summary": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
       "source": "Dark Reading",
       "topic": "Cybersecurity",
-      "date": "2026-12-09T21:14:07.000Z"
+      "date": "2026-12-10T20:38:29.000Z"
     },
     {
-      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-      "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point…",
+      "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
+      "link": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
+      "summary": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
+      "source": "Dark Reading",
+      "topic": "Cybersecurity",
+      "date": "2026-12-10T19:38:50.000Z"
+    },
+    {
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a…",
       "source": "The Hacker News",
       "topic": "Cybersecurity",
-      "date": "2026-12-09T17:28:54.000Z"
+      "date": "2026-12-10T18:44:25.000Z"
+    },
+    {
+      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+      "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been…",
+      "source": "The Hacker News",
+      "topic": "Cybersecurity",
+      "date": "2026-12-10T18:18:28.000Z"
+    },
+    {
+      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+      "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up…",
+      "source": "The Hacker News",
+      "topic": "Cybersecurity",
+      "date": "2026-12-10T18:07:02.000Z"
+    },
+    {
+      "title": "Who Were the Amorites?",
+      "link": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/who-were-the-amorites/",
+      "summary": "“Son of man, make known to Jerusalem her abominations, and say, ‘Thus says the Lord God to Jerusalem: Your origin and your birth are of…",
+      "source": "Biblical Archaeology Society",
+      "topic": "Biblical Archaeology",
+      "date": "2026-12-10T12:00:49.000Z"
+    },
+    {
+      "title": "The Siloam Pool: Where Jesus Healed the Blind Man",
+      "link": "https://www.biblicalarchaeology.org/daily/biblical-sites-places/biblical-archaeology-sites/the-siloam-pool-where-jesus-healed-the-blind-man/",
+      "summary": "The Siloam Pool has long been considered a sacred Christian site, even if the correct identification of the site itself was uncertain. According to the Gospel of John, it was at the Siloam Pool where Jesus healed the…",
+      "source": "Biblical Archaeology Society",
+      "topic": "Biblical Archaeology",
+      "date": "2026-12-10T12:00:12.000Z"
     },
     {
       "title": "Why Were Coin Hoards Buried Beneath Synagogues?",
@@ -256,22 +272,6 @@
       "source": "Biblical Archaeology Society",
       "topic": "Biblical Archaeology",
       "date": "2026-12-08T12:00:17.000Z"
-    },
-    {
-      "title": "Jerusalem Camp of the Tenth Legion Found?",
-      "link": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-rome/jerusalem-camp-of-tenth-legion-found/",
-      "summary": "Many of us are fascinated by the Roman Empire, especially when its story intersects with Jewish and Christian history. One of the most famous such…",
-      "source": "Biblical Archaeology Society",
-      "topic": "Biblical Archaeology",
-      "date": "2026-12-07T11:45:54.000Z"
-    },
-    {
-      "title": "Tomb of Ancient Greek Noblewoman Discovered",
-      "link": "https://www.biblicalarchaeology.org/daily/ancient-cultures/tomb-of-ancient-greek-noblewoman-discovered/",
-      "summary": "During salvage excavations in central Greece, archaeologists discovered a cemetery dating to the Archaic and Classical periods (c. 800–323 BCE). It was what they discovered…",
-      "source": "Biblical Archaeology Society",
-      "topic": "Biblical Archaeology",
-      "date": "2026-12-07T11:00:38.000Z"
     },
     {
       "title": "Simply Cyber Newsletter #210",
