@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-10T05:40:54-06:00",
+  "updated": "2026-12-11T05:34:44-06:00",
   "articles": [
+    {
+      "date": "2026-12-11",
+      "title": "The Underground Partnership That Helped Plants Conquer Land",
+      "category": "Nature",
+      "paragraphs": [
+        "Beneath your feet, in almost any forest or field, a quiet trade deal is underway. Plants make sugars through photosynthesis and hand them over to fungi. In return, the fungi deliver water and minerals like phosphorus, nitrogen, and zinc from the soil. This partnership is called a mycorrhiza, from the Ancient Greek words for fungus and root.",
+        "The arrangement is remarkably common. Most plant species form mycorrhizal associations, and the most widespread type, the arbuscular kind, shows up in about 70 percent of plant species, including cereals and legumes. A few plant families, such as the mustard family, cannot do it at all. Genetic evidence suggests they lost the ability somewhere along the way, since it was originally ancestral to all land plants.",
+        "The story goes back a very long way. Before plants colonized land, soils were short on nutrients, and plants had not yet developed roots. Many paleomycologists think fungi served as a kind of primitive root system for those early pioneers, helping them absorb phosphate from bare mineral ground. Fossils from the 407 million year old Rhynie chert show fungi living inside the cells of early plants, with the tiny nutrient-swapping structures still preserved. Because those plants had no true roots, scientists call these associations mycorrhiza-like.",
+        "The idea took a while to catch on among humans. German botanist A.B. Frank named mycorrhizae in 1885. Earlier, in 1881, Franciszek Kamieński showed that one plant relied on fungi from neighboring trees for nutrition. In 1899, Noël Bernard found that certain orchids need a specific fungus just to germinate their seeds. In 2008, Laccaria bicolor became the first ectomycorrhizal fungus to have its genome sequenced.",
+        "Different partnerships evolved at different times. Ectomycorrhizae, common in trees like pines, arose much later, and the fungi behind them evolved from free-living decomposers, in some cases losing the genes needed to break down wood. That happened around 80 times in fungi. And here is the delightful twist: genetic evidence suggests that the famous partnership between legumes and nitrogen-fixing bacteria is itself derived from mycorrhizal symbiosis. One ancient fungal handshake may have inspired another."
+      ],
+      "words": 348,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Mycorrhiza",
+        "requested": "Mycorrhiza",
+        "url": "https://en.wikipedia.org/wiki/Mycorrhiza",
+        "pageid": 59358,
+        "revid": 1383329194,
+        "revision_time": "2026-11-02T03:38:19Z"
+      }
+    },
     {
       "date": "2026-12-10",
       "title": "The Girl With the Pearl Earring Who Was Bought for Pocket Change",
