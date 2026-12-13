@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-11T05:34:44-06:00",
+  "updated": "2026-12-12T22:30:35-06:00",
   "articles": [
+    {
+      "date": "2026-12-12",
+      "title": "Abracadabra: The Fever Cure That Became a Magic Trick",
+      "category": "Word Origins",
+      "paragraphs": [
+        "Before it was something a magician shouts over a top hat, abracadabra was medicine. Or at least, someone really hoped it was.",
+        "The first known mention of the word comes from the second century AD, in a book called Liber Medicinalis by Serenus Sammonicus, physician to the Roman emperor Caracalla. In chapter 52, he prescribed that people suffering from malaria wear an amulet with abracadabra written on it in the form of a triangle. The power of the amulet, he claimed, makes lethal diseases go away. Other Roman emperors, including Geta and Severus Alexander, followed his medical teachings and may have used the incantation too.",
+        "The triangle was the clever part. A sick person wore a piece of parchment around the neck, inscribed with a triangular formula built from the word. It was believed that writing it out this way made it act like a funnel, driving the sickness out of the body. The Gnostics of the sect of Basilides also used it, calling on helpful spirits against disease and misfortune, and it turns up on Abraxas stones that people wore as amulets. Its use eventually spread well beyond the Gnostics.",
+        "So where did the word come from? Nobody knows. Guesses include an Aramaic phrase meaning \"I create like the word,\" similar words in Latin and Greek, and even the first four letters of the Greek alphabet. Historian Don Skemer suggests a Hebrew phrase, ha brachah dabarah, meaning \"name of the blessed.\" The Oxford English Dictionary says no documentation supports any of these conjectures. Aramaic linguist Steve Caruso argues the word cannot be Aramaic at all, and blames the popular version of that story on a long discussion on an early internet message board.",
+        "Not everyone was convinced of its power. The Puritan minister Increase Mather dismissed it as bereft of power, and Daniel Defoe wrote scornfully about Londoners who posted the word on their doorways to ward off sickness during the Great Plague of London. By the early 1800s, it was being used as an example of what magicians say, and today it is the classic word at the climax of a trick.",
+        "The word even got a makeover in the twentieth century. Aleister Crowley tweaked it into Abrahadabra in The Book of the Law, the central sacred text of Thelema. Not bad for a word that started out as a fever remedy."
+      ],
+      "words": 394,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Abracadabra",
+        "requested": "Abracadabra",
+        "url": "https://en.wikipedia.org/wiki/Abracadabra",
+        "pageid": 2986,
+        "revid": 1379359483,
+        "revision_time": "2026-10-09T13:52:44Z"
+      }
+    },
     {
       "date": "2026-12-11",
       "title": "The Underground Partnership That Helped Plants Conquer Land",
