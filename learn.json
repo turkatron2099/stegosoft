@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-12T22:30:35-06:00",
+  "updated": "2026-12-13T05:39:08-06:00",
   "articles": [
+    {
+      "date": "2026-12-13",
+      "title": "The Night a Whole Village Pretended to Be on Fire",
+      "category": "Customs and Traditions",
+      "paragraphs": [
+        "What if the best way to fool the king of heaven was to make your village look like it was already burning? According to one legend behind China's Lantern Festival, that is exactly what happened, and people have been hanging red lanterns ever since.",
+        "The festival falls on the fifteenth day of the first month of the lunisolar Chinese calendar, under a full moon. It usually lands in February or early March and wraps up the traditional Chinese New Year celebrations. Its roots reach back more than 2,000 years, and by the Western Han dynasty it was already a big deal. One popular story credits Emperor Ming, who noticed Buddhist monks lighting lanterns in temples and ordered every household, temple, and the imperial palace to do the same. A custom was born.",
+        "Then there are the legends. In one, villagers killed the Jade Emperor's favorite crane, and he planned a storm of fire as revenge. His daughter warned the villagers, and a wise man suggested red lanterns, bonfires, and firecrackers so the village would look as if it were already ablaze. The troops from heaven were fooled and went home. In another tale, a clever adviser named Dongfang Shuo helped a homesick palace maid named Yuan-Xiao see her family again. He spread word of a coming fire and told the emperor to have everyone cook sweet dumplings and light lanterns. The trick worked, and the day took her name.",
+        "Those dumplings are still on the menu. Tangyuan, or yuanxiao in northern China, are glutinous rice balls filled with red bean paste, sesame paste, or peanut butter. Their round shape, and the round bowls they are served in, stand for family togetherness.",
+        "Lanterns, usually red for good fortune, are the stars of the night. Children carry them and solve riddles written on them, a tradition dating to the Song dynasty. Correct guessers could win prizes such as ink, brushes, fans, or fruit. The festival has also been called the traditional Chinese Valentine's Day, since it was once among the few times young women could leave home and meet potential suitors.",
+        "And the scale can be dazzling. In Chengdu, one lantern fair features a golden dragon spiraling up a 38-meter pole, spewing fireworks from its mouth."
+      ],
+      "words": 374,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Lantern Festival",
+        "requested": "Lantern Festival",
+        "url": "https://en.wikipedia.org/wiki/Lantern_Festival",
+        "pageid": 463617,
+        "revid": 1389146900,
+        "revision_time": "2026-12-02T01:48:33Z"
+      }
+    },
     {
       "date": "2026-12-12",
       "title": "Abracadabra: The Fever Cure That Became a Magic Trick",
