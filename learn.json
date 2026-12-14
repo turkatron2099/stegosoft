@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-13T05:39:08-06:00",
+  "updated": "2026-12-14T05:35:40-06:00",
   "articles": [
+    {
+      "date": "2026-12-14",
+      "title": "Cappadocia: The Land of Fairy Chimneys and Hidden Cities",
+      "category": "Geography",
+      "paragraphs": [
+        "Imagine a landscape so strange that people dug entire underground cities into it just to hide. That is Cappadocia, a historical region in central Turkey, where the ground itself seems to have a wild imagination.",
+        "The story starts with fire. Ancient eruptions of Mount Erciyes, Mount Hasan, and Göllüdağ blanketed the area in thick volcanic deposits. Over millions of years, wind and water carved those soft rocks into the region's famous fairy chimneys. Some formations, like Ortahisar and Uçhisar, were made of harder layers that resisted erosion, so they stayed standing tall. People later turned them into rock-cut castles and settlements. In October 2022, the International Union of Geological Sciences even named the Cappadocian ignimbrites sequence one of 100 geological heritage sites around the world.",
+        "The climate is as dramatic as the scenery. Cappadocia sits on a high plateau more than 1,000 meters up, with hot, dry summers and cold, snowy winters. Rainfall is sparse. The tallest peak, Mount Erciyes, rises 3,916 meters near the modern city of Kayseri.",
+        "The name has a long history too. It first appears in the late sixth century BC in inscriptions of the Persian emperors Darius the Great and Xerxes I, as Katpatuka. Scholars still debate what it means, but one modern idea points to a Hittite phrase meaning \"place below.\" Herodotus said the Persians gave the Cappadocians their name, while the Greeks called them \"White Syrians.\"",
+        "Cappadocia has seen plenty of rulers. It was the homeland of the Hittites, then fell under Persian influence, then became an independent kingdom after Alexander the Great, with Ariarathes I declaring himself king. Eventually Rome took over, and in AD 17 the emperor Tiberius reduced it to a Roman province. By 314, it was the largest province of the Roman Empire.",
+        "It also became a center of early Christian learning. The Cappadocian Fathers of the 4th century shaped early Christian philosophy, and hundreds of churches and monasteries still dot the region, including those at Göreme and Ihlara. And here is the delightful twist: the Romans came to see Cappadocia as a place with a strong Persian flavor, and Strabo called it \"almost a living part of Persia,\" with fire temples where priests kept sacred flames burning. Iranian fire worship there is attested as late as the year 465."
+      ],
+      "words": 381,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Cappadocia",
+        "requested": "Cappadocia",
+        "url": "https://en.wikipedia.org/wiki/Cappadocia",
+        "pageid": 79642,
+        "revid": 1389206363,
+        "revision_time": "2026-12-02T09:44:23Z"
+      }
+    },
     {
       "date": "2026-12-13",
       "title": "The Night a Whole Village Pretended to Be on Fire",
