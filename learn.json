@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-14T05:35:40-06:00",
+  "updated": "2026-12-15T05:34:55-06:00",
   "articles": [
+    {
+      "date": "2026-12-15",
+      "title": "The Dark One: How Coffee Conquered the World",
+      "category": "Food and Drink",
+      "paragraphs": [
+        "Your morning cup has a surprisingly dramatic past, full of legends, monks who couldn't sleep, and a pope with a very important ruling. Coffee is simply a drink brewed from roasted, ground beans, but getting from a wild plant to your mug took centuries and crossed several continents.",
+        "The most famous origin story features Kaldi, a goatherd who noticed his flock bouncing with energy after chewing on a plant. It's a great tale, but it doesn't appear in writing until 1671, and the name Kaldi seems to be a much later invention. What we do know is more grounded: the earliest reports of coffee drinking come from the Sufis of Yemen in the middle of the 15th century, who used it to stay awake during their religious rituals. For a long time, Yemen was the world's coffee source, and up to the end of the 17th century, most of the world's coffee came from there.",
+        "From there, the drink traveled fast. The first coffeehouse in the Ottoman Empire opened in 1555 in Istanbul. In Europe, coffee faced some suspicion, with appeals to ban it as a \"Muslim drink,\" until Pope Clement VIII declared it a Christian beverage in 1600. Venice opened the first European coffeehouse outside the Ottoman Empire in 1647. Oxford's Queen's Lane Coffee House, established in 1654, is still around today.",
+        "Then came the plantations. The Dutch brought coffee to Java, and a Frenchman named Gabriel de Clieu carried a plant to Martinique in the 1720s. Much of the world's cultivated arabica coffee descends from it. Brazil got its first coffee in 1727, and by 1852 it was the largest producer in the world. By 1920, around half of all coffee produced worldwide was consumed in the United States.",
+        "Today, coffee is grown in over 70 countries, and the global industry was worth US$495.50 billion in 2023. Yet the word itself hints at its charm. It traces back to the Arabic qahwah, most likely meaning \"the dark one.\" And here's a fun twist: medieval Arabic writers thought the word meant \"wine,\" because of the drink's deep color. Before it became the world's wake-up call, coffee was named after a drink people used to unwind."
+      ],
+      "words": 366,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Coffee",
+        "requested": "Coffee",
+        "url": "https://en.wikipedia.org/wiki/Coffee",
+        "pageid": 604727,
+        "revid": 1390042361,
+        "revision_time": "2026-12-07T05:07:20Z"
+      }
+    },
     {
       "date": "2026-12-14",
       "title": "Cappadocia: The Land of Fairy Chimneys and Hidden Cities",
