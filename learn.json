@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-15T05:34:55-06:00",
+  "updated": "2026-12-16T05:31:11-06:00",
   "articles": [
+    {
+      "date": "2026-12-16",
+      "title": "The Beaver: Nature's Busiest Engineer, Built for Water",
+      "category": "Nature",
+      "paragraphs": [
+        "Imagine an animal that chews down trees, builds its own pond, and then constructs a house in the middle of it. That is just a normal workweek for the beaver, the second-largest living rodent on Earth, after the capybara. Adults usually weigh 11 to 30 kilograms, though some reach 50 kilograms, or 110 pounds.",
+        "Every part of a beaver seems designed for the job. Its four chisel-shaped incisors never stop growing, and they are stained orange or reddish brown by iron compounds in the enamel. Its lips can close behind those teeth, so it can gnaw underwater without swallowing a drop. Its nostrils and ears have valves that shut when it dives, and clear membranes cover its eyes. The back of its tongue can even rise to form a waterproof seal. A beaver can hold its breath for as long as 15 minutes, although most dives last less than 30 seconds.",
+        "The famous tail is a multitool. It props the beaver up while it chews through a trunk, steers like a rudder while swimming, and stores fat for winter. Its system of blood vessels helps the animal shed heat when it is warm and keep heat when it is cold. Meanwhile, the webbed hind feet do the swimming, while the hand-like front feet handle food and building materials.",
+        "Beaver dams hold back water and form ponds, and the lodges built there serve as shelters. The wetlands that result are used by many other species, which is why beavers are called a keystone species. Beavers live in monogamous pairs with their offspring, and after their first year, the young help repair dams and lodges. Older siblings may even help raise new babies. They also mark territory with scent mounds, and they can recognize relatives by smell, tolerating kin as neighbors.",
+        "The fur trade nearly wiped them out. North America may once have had 60 to 400 million beavers, and by the late 20th century protections had helped numbers recover to an estimated 6 to 12 million. In Europe, hunting once left Eurasian beavers at about 1,200 individuals in scattered pockets. By 2020, that number was estimated at over one million.",
+        "Here is the delightful twist: the two species cannot interbreed. The Eurasian beaver has 48 chromosomes and the North American beaver has 40, and for decades scientists thought they were one and the same."
+      ],
+      "words": 393,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Beaver",
+        "requested": "Beaver",
+        "url": "https://en.wikipedia.org/wiki/Beaver",
+        "pageid": 4399,
+        "revid": 1387274345,
+        "revision_time": "2026-11-23T06:57:14Z"
+      }
+    },
     {
       "date": "2026-12-15",
       "title": "The Dark One: How Coffee Conquered the World",
