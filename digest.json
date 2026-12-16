@@ -1,117 +1,237 @@
 {
-  "generatedAt": "2026-12-16T09:12:48.988Z",
+  "generatedAt": "2026-12-16T21:07:21.704Z",
   "items": [
     {
-      "title": "Morning news brief",
-      "link": "https://www.npr.org/2026/12/16/nx-s1-6075970/morning-news-brief",
-      "summary": "",
+      "title": "Jimmy Kimmel, ABC Sign New Deal for 2027-2028 Season; Summer Hosts Cut",
+      "link": "https://bleedingcool.com/tv/jimmy-kimmel-abc-sign-deal-for-2027-2028-season-summer-hosts-cut/",
+      "summary": "Reports are that Jimmy Kimmel and Disney-owned ABC have signed a new deal that would keep Kimmel on the air through May 2028.",
+      "source": "Bleeding Cool",
+      "topic": "Comics",
+      "date": "2026-12-16T21:05:08.000Z"
+    },
+    {
+      "title": "Avengers: Doomsday Officially Joins the Worst MCU Club to Be In, And There’s Only 4 Movies in It",
+      "link": "https://comicbook.com/movies/news/avengers-doomsday-officially-joins-the-worst-mcu-club-to-be-in-and-theres-only-4-movies-in-it/",
+      "summary": "Marvel Studios Avengers: Doomsday is about to open in theaters at a moment when the Marvel Cinematic Universe is in its most precarious spot ever. The “Multiverse Saga” has not hit like Marvel Studios hoped it would;…",
+      "source": "ComicBook.com",
+      "topic": "Comics",
+      "date": "2026-12-16T21:02:03.000Z"
+    },
+    {
+      "title": "UK Plans To Charge Every Household To Fund the BBC",
+      "link": "https://news.slashdot.org/story/26/12/16/1945225/uk-plans-to-charge-every-household-to-fund-the-bbc?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "summary": "The U.K. government plans to replace its decades-old TV license fee with a mandatory annual levy of 150 pounds ($192) per household starting in 2028, regardless of whether residents use the BBC. The proposal would…",
+      "source": "Slashdot",
+      "topic": "Technology",
+      "date": "2026-12-16T21:00:00.000Z"
+    },
+    {
+      "title": "Marvel Reveals Hulk #1 Blind Bag Covers For Free Comic Book Day 2027",
+      "link": "https://bleedingcool.com/comics/marvel-reveals-hulk-1-blind-bag-covers-for-free-comic-book-day-2027/",
+      "summary": "Marvel Comics reveals the Hulk #1 Blind Bag covers for its Free Comic Book Day 2027 launch",
+      "source": "Bleeding Cool",
+      "topic": "Comics",
+      "date": "2026-12-16T20:58:13.000Z"
+    },
+    {
+      "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
+      "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+      "summary": "Curious what we talked about this year beyond the headlines? Here are eight <em>Morning Edition</em> interviews worth a second listen.",
       "source": "NPR",
       "topic": "Top News",
-      "date": "2026-12-16T09:03:06.000Z"
+      "date": "2026-12-16T20:51:51.000Z"
     },
     {
-      "title": "8 'Far Side' Comics That Prove Gary Larson Didn’t Need Cows to Make Farm Animals Funny",
-      "link": "https://www.polygon.com/funniest-far-side-farm-animals-comic-strips-withou-cows/",
-      "summary": "Gary Larson featured cows frequently in his comic strip The Far Side, but he also poked fun at other farm animals. Here are eight examples.",
-      "source": "Polygon",
-      "topic": "Gaming",
-      "date": "2026-12-16T09:00:17.000Z"
-    },
-    {
-      "title": "How Can the Avengers Beat Doom? 4 Marvel Weapons That Will Help Win the Fight",
-      "link": "https://comicbook.com/movies/list/how-can-the-avengers-beat-doom-4-marvel-weapons-that-will-help-win-the-fight/",
-      "summary": "Doctor Doom is going to be a serious problem for the Avengers come Doomsday. He’s not just another villain who shows up, threatens the world, and eventually gets beaten up by some of their team members. But honestly, at…",
-      "source": "ComicBook.com",
-      "topic": "Comics",
-      "date": "2026-12-16T08:39:00.000Z"
-    },
-    {
-      "title": "No win in nine - can O'Neil save big-spending Ipswich?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro?at_medium=RSS&at_campaign=rss",
-      "summary": "Ipswich are 18th in the Premier League and winless in their past nine games - can boss Gary O'Neil turn things around?",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
       "source": "BBC News",
       "topic": "Top News",
-      "date": "2026-12-16T08:23:02.000Z"
+      "date": "2026-12-16T20:46:34.000Z"
     },
     {
-      "title": "Rogue Trooper: Official Teaser Trailer #2 Has Been Released",
-      "link": "https://bleedingcool.com/movies/rogue-trooper-official-teaser-trailer-2-has-been-released/",
-      "summary": "The second official teaser trailer for Duncan Jones's animated adaptation of Rogue Trooper has been released.",
-      "source": "Bleeding Cool",
-      "topic": "Comics",
-      "date": "2026-12-16T07:47:08.000Z"
-    },
-    {
-      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-      "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-      "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to…",
-      "source": "The Hacker News",
-      "topic": "Cybersecurity",
-      "date": "2026-12-16T07:14:09.000Z"
-    },
-    {
-      "title": "Europe Votes To Develop Independent Astronaut Program",
-      "link": "https://science.slashdot.org/story/26/12/15/212233/europe-votes-to-develop-independent-astronaut-program?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "summary": "European ministers have authorized the European Space Agency (ESA) to develop plans for an independent human spaceflight program that could eventually send astronauts to the Moon without relying on NASA or SpaceX. The…",
-      "source": "Slashdot",
-      "topic": "Technology",
-      "date": "2026-12-16T07:00:00.000Z"
-    },
-    {
-      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-      "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-      "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its…",
-      "source": "The Hacker News",
-      "topic": "Cybersecurity",
-      "date": "2026-12-16T06:26:32.000Z"
-    },
-    {
-      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog,…",
-      "source": "The Hacker News",
-      "topic": "Cybersecurity",
-      "date": "2026-12-16T05:46:48.000Z"
-    },
-    {
-      "title": "Nintendo Switch Online Closes Out 2026 With Three SNES Titles",
-      "link": "https://bleedingcool.com/games/nintendo-switch-online-closes-out-2026-with-three-snes-titles/",
-      "summary": "Nintendo Switch Online adds SNES games Mr. Nutz and Dragon View, as well as the Super Famicom title Umihara Kawase to the retro library.",
-      "source": "Bleeding Cool",
-      "topic": "Comics",
-      "date": "2026-12-16T05:42:11.000Z"
-    },
-    {
-      "title": "Vampirella: Paradise #2 Preview: The Past Won't Stay Buried",
-      "link": "https://bleedingcool.com/comics/vampirella-paradise-2-preview-the-past-wont-stay-buried/",
-      "summary": "Vampirella: Paradise #2 arrives December 16 from Dynamite as recurring nightmares pull at a forgotten past beneath her bright new life.",
-      "source": "Bleeding Cool",
-      "topic": "Comics",
-      "date": "2026-12-16T05:27:09.000Z"
-    },
-    {
-      "title": "Total War Aired a Special Show & Tell Livestream to Close Out 2026",
-      "link": "https://bleedingcool.com/games/total-war-aired-a-special-show-tell-livestream-to-close-out-2026/",
-      "summary": "The Total War: Show & Tell - End of Year 2026 livestream took place today, showing fans what's to come across three different titles.",
-      "source": "Bleeding Cool",
-      "topic": "Comics",
-      "date": "2026-12-16T05:12:11.000Z"
-    },
-    {
-      "title": "3 2026 Sci-Fi TV Shows That Are 10/10, With a Combined 28 Episodes",
-      "link": "https://comicbook.com/tv-shows/list/3-2026-sci-fi-tv-shows-that-are-10-10-with-a-combined-28-episodes/",
-      "summary": "2026 was a stellar year for sci-fi television. With streaming services like Apple TV+, Amazon Prime Video, and Netflix leading the charge, we’ve had an avalanche of new seasons of some of our favorite science fiction…",
+      "title": "David Corenswet Addresses Superman Future And His Feelings on Not Returning After Man of Tomorrow",
+      "link": "https://comicbook.com/dc/news/david-corenswet-addresses-superman-future-and-his-feelings-on-not-returning-after-man-of-tomorrow/",
+      "summary": "David Corenswet has addressed his future as Superman and how he would feel if next year’s Man of Tomorrow marked his final appearance as the character. Corenswet made his debut as the Man of Steel in James Gunn’s…",
       "source": "ComicBook.com",
       "topic": "Comics",
-      "date": "2026-12-16T04:51:57.000Z"
+      "date": "2026-12-16T20:42:56.000Z"
     },
     {
-      "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
-      "link": "https://yro.slashdot.org/story/26/12/16/0049247/jensen-huang-admitted-sex-with-more-foreign-women-prompting-concerns?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "summary": "An anonymous reader quotes a report from The New York Times: Jensen Huang, the chief executive of Nvidia, admitted at a closed-door congressional hearing last week to having sex with more foreign nationals than he had…",
+      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+      "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+      "source": "Dark Reading",
+      "topic": "Cybersecurity",
+      "date": "2026-12-16T20:38:20.000Z"
+    },
+    {
+      "title": "Ted: The Animated Series: Mooney & Richman on Apollo, Ruth, and More.",
+      "link": "https://bleedingcool.com/tv/ted-the-animated-series-mooney-richman-on-apollo-ruth-and-more/",
+      "summary": "Ted: The Animated Series' Kyle Mooney and Liz Richman spoke with us about voicing teens Apollo and Ruth, Seth MacFarlane, and much more.",
+      "source": "Bleeding Cool",
+      "topic": "Comics",
+      "date": "2026-12-16T20:37:09.000Z"
+    },
+    {
+      "title": "The Beast Committed His Greatest Crime By Taking Away the Two Things That Mean the Most to Cyclops",
+      "link": "https://comicbook.com/comics/news/the-beast-committed-his-greatest-crime-by-taking-away-the-two-things-that-mean-the-most-to-cyclops/",
+      "summary": "Image Courtesy of Marvel The X-Men storyline “DNX” ended with the seeming deaths of Cyclops and the Chairman in the final climactic battle. While the X-Men believed this to be true, there was an epilogue after that…",
+      "source": "ComicBook.com",
+      "topic": "Comics",
+      "date": "2026-12-16T20:37:00.000Z"
+    },
+    {
+      "title": "The truth behind The Odyssey's stunts",
+      "link": "https://www.polygon.com/video/the-truth-behind-the-odyssey-s-stunts/",
+      "summary": "Matt Damon and John Leguizamo reveal what it really took to pull off The Odyssey's most memorable moments.#TheOdyssey #MattDamon #JohnLeguizamo #ChristopherNolan",
+      "source": "Polygon",
+      "topic": "Gaming",
+      "date": "2026-12-16T20:21:08.000Z"
+    },
+    {
+      "title": "GOTY 2027 Is Already Looking Seriously Competitive",
+      "link": "https://www.polygon.com/goty-2027-game-awards-preview/",
+      "summary": "The Game Awards 2027 will see serious Game of the Year competition from games like Final Fantasy 7 Revelation and God of War Laufey",
+      "source": "Polygon",
+      "topic": "Gaming",
+      "date": "2026-12-16T20:00:17.000Z"
+    },
+    {
+      "title": "Anna's Archive Shuts Down",
+      "link": "https://yro.slashdot.org/story/26/12/16/1934231/annas-archive-shuts-down?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "summary": "Anna's Archive, one of the world's largest shadow libraries, announced Wednesday that it has effectively shut down after losing access to its servers. \"Due to what appears to be an enforcement action, we are locked out…",
       "source": "Slashdot",
       "topic": "Technology",
-      "date": "2026-12-16T03:30:00.000Z"
+      "date": "2026-12-16T20:00:00.000Z"
+    },
+    {
+      "title": "How to use the Golden Emblem in Path of Exile 2",
+      "link": "https://www.polygon.com/path-of-exile-poe-2-golden-emblem-oathwatch-royal-colossush-act-3/",
+      "summary": "Here's how to use the Golden Emblem in Path of Exile 2, a green key item you find in Act 3, and where to find the boss who drops it.",
+      "source": "Polygon",
+      "topic": "Gaming",
+      "date": "2026-12-16T19:59:57.000Z"
+    },
+    {
+      "title": "Dev Apologizes For Every Game It Ever Made, Says Next Shooter Will Be Free",
+      "link": "https://www.polygon.com/splitgate-2-arena-reloaded-halo-with-portals-steam-shooter-1047/",
+      "summary": "Executives at 1047 say they know they messed up with Splitgate and Empulse, and promise to do better on future FPS releases",
+      "source": "Polygon",
+      "topic": "Gaming",
+      "date": "2026-12-16T19:47:22.000Z"
+    },
+    {
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+      "source": "Ars Technica",
+      "topic": "Technology",
+      "date": "2026-12-16T19:46:55.000Z"
+    },
+    {
+      "title": "Ex-Bungie Creative Lead Returns to Halo Under Activision's Methodical Games",
+      "link": "https://www.ign.com/articles/ex-bungie-creative-lead-returns-to-halo-under-activisions-methodical-games",
+      "summary": "An ex-Bungie creative lead is returning to the Halo franchise under Activision's new studio, Methodical Games.",
+      "source": "IGN",
+      "topic": "Gaming",
+      "date": "2026-12-16T19:40:50.000Z"
+    },
+    {
+      "title": "All fish locations in Hollow Knight Silksong",
+      "link": "https://www.polygon.com/hollow-knight-silksong-fishing-locations-spots-species/",
+      "summary": "Every fish species and where to catch them in Hollow Knight: Silksong",
+      "source": "Polygon",
+      "topic": "Gaming",
+      "date": "2026-12-16T19:31:13.000Z"
+    },
+    {
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host…",
+      "source": "The Hacker News",
+      "topic": "Cybersecurity",
+      "date": "2026-12-16T19:26:51.000Z"
+    },
+    {
+      "title": "Apple Announces $8.5 Billion Deal With Micron For Memory",
+      "link": "https://hardware.slashdot.org/story/26/12/16/1824239/apple-announces-85-billion-deal-with-micron-for-memory?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "summary": "Apple has announced an $8.5 billion deal with Micron to manufacture specialized memory chips for its cellular modems in Virginia. Production is expected to begin in 2028 and support more than 3,100 regional jobs. CNBC…",
+      "source": "Slashdot",
+      "topic": "Technology",
+      "date": "2026-12-16T19:00:00.000Z"
+    },
+    {
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login…",
+      "source": "The Hacker News",
+      "topic": "Cybersecurity",
+      "date": "2026-12-16T18:49:03.000Z"
+    },
+    {
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "source": "Ars Technica",
+      "topic": "Technology",
+      "date": "2026-12-16T18:47:34.000Z"
+    },
+    {
+      "title": "Google To Let Schools Opt Out of AI Mode",
+      "link": "https://yro.slashdot.org/story/26/12/16/1710234/google-to-let-schools-opt-out-of-ai-mode?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "summary": "Google has agreed to pay $1 billion in a record settlement under the Children's Online Privacy Protection Act to resolve FTC allegations that it deceptively rolled out Gemini to children under 13 without parental…",
+      "source": "Slashdot",
+      "topic": "Technology",
+      "date": "2026-12-16T18:00:00.000Z"
+    },
+    {
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled…",
+      "source": "The Hacker News",
+      "topic": "Cybersecurity",
+      "date": "2026-12-16T17:00:55.000Z"
+    },
+    {
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed…",
+      "source": "The Hacker News",
+      "topic": "Cybersecurity",
+      "date": "2026-12-16T16:56:17.000Z"
+    },
+    {
+      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+      "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
+      "source": "Dark Reading",
+      "topic": "Cybersecurity",
+      "date": "2026-12-16T15:48:55.000Z"
+    },
+    {
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two…",
+      "source": "The Hacker News",
+      "topic": "Cybersecurity",
+      "date": "2026-12-16T15:16:11.000Z"
+    },
+    {
+      "title": "Egyptian Campaign in Canaan Confirmed",
+      "link": "https://www.biblicalarchaeology.org/daily/biblical-artifacts/inscriptions/egyptian-campaign-in-canaan-confirmed/",
+      "summary": "For more than a century, biblical scholars and Egyptologists have turned to a massive black granite slab known as the Merneptah Stele for the earliest…",
+      "source": "Biblical Archaeology Society",
+      "topic": "Biblical Archaeology",
+      "date": "2026-12-16T11:45:38.000Z"
+    },
+    {
+      "title": "Cryptic Qumran Code Broken?",
+      "link": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/cryptic-qumran-code-broken/",
+      "summary": "The Dead Sea Scrolls were written in a wide range of languages and scripts, including two scripts written in code, commonly known as Cryptic A…",
+      "source": "Biblical Archaeology Society",
+      "topic": "Biblical Archaeology",
+      "date": "2026-12-16T11:00:47.000Z"
     },
     {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -120,110 +240,6 @@
       "source": "Krebs on Security",
       "topic": "Cybersecurity",
       "date": "2026-12-16T03:00:29.000Z"
-    },
-    {
-      "title": "New York Game Awards 2027 Nominees Revealed Alongside Three New Categories",
-      "link": "https://www.ign.com/articles/new-york-game-awards-2027-nominees-revealed-alongside-three-new-categories",
-      "summary": "The New York Game Awards Critics Circle has officially revealed the nominees for the 16th annual New York Game Awards.",
-      "source": "IGN",
-      "topic": "Gaming",
-      "date": "2026-12-16T00:18:16.000Z"
-    },
-    {
-      "title": "FDA Approves First Blood Test To Screen For Multiple Cancers",
-      "link": "https://science.slashdot.org/story/26/12/15/2137237/fda-approves-first-blood-test-to-screen-for-multiple-cancers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "summary": "Longtime Slashdot reader schwit1 shares a report from OncoDaily: The U.S. Food and Drug Administration (FDA) approved GRAIL's Galleri on December 15, 2026, making it the first FDA-approved multi-cancer detection (MCD)…",
-      "source": "Slashdot",
-      "topic": "Technology",
-      "date": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-      "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-      "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
-      "source": "Ars Technica",
-      "topic": "Technology",
-      "date": "2026-12-15T23:33:33.000Z"
-    },
-    {
-      "title": "Avengers: Doomsday Reviews Are Officially In — and They're Not Pretty",
-      "link": "https://www.polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score/",
-      "summary": "Avengers: Doomsday reviews are live and it's looking like a disastrous revival for Marvel Studios, with a series-low Rotten Tomatoes score.",
-      "source": "Polygon",
-      "topic": "Gaming",
-      "date": "2026-12-15T23:29:56.000Z"
-    },
-    {
-      "title": "Avengers: Doomsday Review: Doomed to Tear Marvel’s Fanbase Apart",
-      "link": "https://www.polygon.com/avengers-doomsday-review/",
-      "summary": "Avengers: Doomsday is a big, exciting comic book movie epic, but its marketing campaign spoiled much of the excitment.",
-      "source": "Polygon",
-      "topic": "Gaming",
-      "date": "2026-12-15T23:00:17.000Z"
-    },
-    {
-      "title": "Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS",
-      "link": "https://news.slashdot.org/story/26/12/15/2121207/canonical-working-to-bring-post-quantum-cryptography-to-ubuntu-2404-lts?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "summary": "Canonical is accelerating its rollout of post-quantum cryptography to Ubuntu 24.04 LTS in response to recent government recommendations. \"Ubuntu already ships post-quantum support in 26.04 LTS, and now we want to give…",
-      "source": "Slashdot",
-      "topic": "Technology",
-      "date": "2026-12-15T23:00:00.000Z"
-    },
-    {
-      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-      "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-      "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
-      "source": "Dark Reading",
-      "topic": "Cybersecurity",
-      "date": "2026-12-15T22:27:20.000Z"
-    },
-    {
-      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-      "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-      "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
-      "source": "Dark Reading",
-      "topic": "Cybersecurity",
-      "date": "2026-12-15T22:06:45.000Z"
-    },
-    {
-      "title": "Stellantis to Pause All North American Production in Early 2027",
-      "link": "https://tech.slashdot.org/story/26/12/15/2111201/stellantis-to-pause-all-north-american-production-in-early-2027?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "summary": "Stellantis will temporarily idle all nine of its North American assembly plants during the first week of 2027, with five remaining closed for at least a month. \"We are taking deliberate steps to align North American…",
-      "source": "Slashdot",
-      "topic": "Technology",
-      "date": "2026-12-15T22:00:00.000Z"
-    },
-    {
-      "title": "WoW Forever May Have Helped Tennis Player Taylor Fritz Win a Huge Tournament",
-      "link": "https://www.ign.com/articles/wow-forever-may-have-helped-tennis-player-taylor-fritz-win-a-huge-tournament",
-      "summary": "World of Warcraft has long had a reputation for being addictive and possibly ruining your potential, but it turns out that playing the game may have actually helped tennis player Taylor Fritz win a tournament.",
-      "source": "IGN",
-      "topic": "Gaming",
-      "date": "2026-12-15T21:47:33.000Z"
-    },
-    {
-      "title": "One of Lego's Most Elusive Pieces Just Turned Up 29 Years Later",
-      "link": "https://www.polygon.com/lego-cargo-spill-octopus-rare-shipping-container-guernsey/",
-      "summary": "This Lego piece with an unusual origin story is considered a ‘holy grail’ by fans",
-      "source": "Polygon",
-      "topic": "Gaming",
-      "date": "2026-12-15T21:16:37.000Z"
-    },
-    {
-      "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-      "link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-      "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
-      "source": "Dark Reading",
-      "topic": "Cybersecurity",
-      "date": "2026-12-15T21:06:58.000Z"
-    },
-    {
-      "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
-      "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.",
-      "source": "Dark Reading",
-      "topic": "Cybersecurity",
-      "date": "2026-12-15T17:46:26.000Z"
     },
     {
       "title": "Does the Merneptah Stele Contain the First Mention of Israel?",
@@ -264,22 +280,6 @@
       "source": "Simply Cyber Newsletter",
       "topic": "Cybersecurity",
       "date": "2026-12-14T11:00:00.000Z"
-    },
-    {
-      "title": "How Bad Was the Babylonian Exile?",
-      "link": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/how-bad-was-the-babylonian-exile/",
-      "summary": "Was there really weeping from the Judahite exiles by the rivers of Babylon? New evidence suggests that life was actually pretty good for some Judahite deportees and their successors.",
-      "source": "Biblical Archaeology Society",
-      "topic": "Biblical Archaeology",
-      "date": "2026-12-13T12:00:55.000Z"
-    },
-    {
-      "title": "Where Is Biblical Bethsaida?",
-      "link": "https://www.biblicalarchaeology.org/daily/news/where-is-biblical-bethsaida/",
-      "summary": "The ancient village of Bethsaida frequently mentioned in the Gospels is believed to be located on the northern shore of the Sea of Galilee, but where precisely the abandoned city lies remains a fiercely-debated question…",
-      "source": "Biblical Archaeology Society",
-      "topic": "Biblical Archaeology",
-      "date": "2026-12-12T12:00:51.000Z"
     },
     {
       "title": "Classic Pokemon Goes Widescreen",
