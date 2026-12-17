@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-16T05:31:11-06:00",
+  "updated": "2026-12-17T05:35:20-06:00",
   "articles": [
+    {
+      "date": "2026-12-17",
+      "title": "Who Really Invented the Hamburger? Nobody Knows",
+      "category": "Food and Drink",
+      "paragraphs": [
+        "You have probably eaten a hamburger without wondering who dreamed it up. Good luck finding out, because at least half a dozen people, and one very famous burger chain, say they deserve the credit.",
+        "The name itself comes from Hamburg, Germany, though exactly how a city became a sandwich is still debated. One theory points to a dish called \"Rundstück warm,\" a warm bread roll eaten in Hamburg by 1869 or earlier. Another says Hamburg steak was served between two pieces of bread to passengers on Hamburg America Line ships, and the shipping company's name stuck to the dish. Even a 1758 cookbook by Hannah Glasse had a recipe for \"Hamburgh sausage\" served on toasted bread.",
+        "Then come the American claimants. Charlie Nagreen, nicknamed \"Hamburger Charlie,\" reportedly sold a meatball between two slices of bread at a Wisconsin fair in 1885 when he was just 15, so customers could eat while walking. Frank and Charles Menches say they ran out of pork sausage at a fair and swapped in beef. Louis Lassen of Louis' Lunch in New Haven, Connecticut, supposedly slapped a grilled patty between two slices of toast around 1900. Oscar Weber Bilby's family points to a Fourth of July in 1891 and a yeast bun, and Oklahoma's governor once declared Tulsa \"The Real Birthplace of the Hamburger.\" Fletcher Davis of Athens, Texas, has his own fans too.",
+        "The trail is muddy partly because there is so little written history, and because the burger spread through tiny vendors at fairs who came and went quickly. It may even be that several people hit on the idea at the same time. By 1904, the hamburger got national attention at the St. Louis World's Fair.",
+        "The burger also needed a makeover. After books by Upton Sinclair and Arthur Kallet criticized the cleanliness of ground beef, families steered clear of it. White Castle, founded in 1921, won them back by cooking in full view of customers and even opening a test kitchen and quality-control lab. Its little square sliders got five holes in each patty, so they cooked evenly with no flipping needed.",
+        "Here is the delightful twist: Summit County, a location tied to one origin story, exists in Ohio, but there is no Summit County in New York."
+      ],
+      "words": 377,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Hamburger",
+        "requested": "Hamburger",
+        "url": "https://en.wikipedia.org/wiki/Hamburger",
+        "pageid": 45728,
+        "revid": 1389652796,
+        "revision_time": "2026-12-04T23:06:56Z"
+      }
+    },
     {
       "date": "2026-12-16",
       "title": "The Beaver: Nature's Busiest Engineer, Built for Water",
