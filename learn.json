@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-17T05:35:20-06:00",
+  "updated": "2026-12-18T06:46:31-06:00",
   "articles": [
+    {
+      "date": "2026-12-18",
+      "title": "The Cozy Sweater Named After a Cavalry Commander",
+      "category": "Word Origins",
+      "paragraphs": [
+        "That comfy, button-up sweater in your closet has a surprisingly dramatic backstory, one that involves a famous military charge and, supposedly, a singed coat.",
+        "A cardigan is a knitted garment with an open front, worn much like a jacket. It may have buttons or not, and even a knitted garment with a zipper can go by the name. What it doesn't do is pull over your head, which is exactly what separates it from a pullover. Traditionally cardigans were made of wool, but today they may be cotton, synthetic fibers, or a blend.",
+        "The name comes from James Brudenell, 7th Earl of Cardigan, a British Army major general who led the Charge of the Light Brigade at the Battle of Balaclava during the Crimean War. The garment is modeled after the knitted wool waistcoat that British officers supposedly wore during the war. Brudenell's fame after the conflict, and the legend surrounding the event, helped make the garment popular.",
+        "Back then, the word referred only to a knitted sleeveless vest. Later it stretched to cover other kinds of garments, including the sleeved versions we know today.",
+        "Fashion history gave the cardigan another boost thanks to Coco Chanel. She is credited with popularizing cardigans for women because she hated how tight-necked men's sweaters messed up her hair when she pulled them over her head. An open front, it turns out, is kinder to a good hairdo. The style became closely tied to the college culture of the Roaring Twenties and early 1930s, and it returned to popularity in the 1950s, 1970s, 1990s, 2000s, and into the early 2010s.",
+        "And here is the delightful twist: one version of the legend says Brudenell invented the cardigan after noticing that the tails of his coat had accidentally been burnt off in a fireplace. So one of the coziest garments around may owe its origin to a coat that got a little too close to the fire."
+      ],
+      "words": 321,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Cardigan (sweater)",
+        "requested": "Cardigan (sweater)",
+        "url": "https://en.wikipedia.org/wiki/Cardigan_(sweater)",
+        "pageid": 197052,
+        "revid": 1390146362,
+        "revision_time": "2026-12-07T20:04:11Z"
+      }
+    },
     {
       "date": "2026-12-17",
       "title": "Who Really Invented the Hamburger? Nobody Knows",
