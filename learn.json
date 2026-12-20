@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-19T05:32:01-06:00",
+  "updated": "2026-12-20T05:32:10-06:00",
   "articles": [
+    {
+      "date": "2026-12-20",
+      "title": "The Two-Leaf Wonder That Refuses to Die in the Desert",
+      "category": "Nature",
+      "paragraphs": [
+        "When the botanist Friedrich Welwitsch first laid eyes on a strange plant in Angola in 1859, he wrote that he could do nothing but kneel down and gaze at it, half afraid that a touch would prove it a figment of his imagination. The plant now carries his name: Welwitschia, a desert oddball unlike almost anything else on Earth.",
+        "Here is its whole look: two leaves. Just two, growing from a large, woody, disc-shaped stem called a crown. Those leaves never stop growing during the plant's entire life, reaching lengths of up to 4 meters. Over the years they split into ribbons and fray from weathering, so an old plant sprawls across the sand like a pile of tattered green streamers. The crown can widen to a meter across, and the largest known individual is 2.77 meters in diameter.",
+        "Welwitschia lives in the Namib desert along the coasts of Angola and Namibia, where the coast gets almost no rain at all. It seems to get by on groundwater and moisture from fog. It is also remarkably long-lived. Many plants are hundreds of years old, and the oldest may be as much as 2,000 years old. Afrikaans speakers call it tweeblaarkanniedood, which means \"two leaves; can't die.\"",
+        "The plant has separate males and females, and both grow cones that can number in the hundreds. The cones make nectar that lures insects, most often flies, which carry pollen from plant to plant. A little insect called the Welwitschia bug is often seen on the plant, but it probably does not help with pollination.",
+        "Scientists once wondered whether Welwitschia was a kind of \"giant seedling\" that never grew up. Research showed otherwise. Instead, the plant seems to have \"lost its head,\" its growth tip, very early in life, which explains its unusual shape.",
+        "Its nicknames are charming too. The Herero name, onyanga, translates to \"onion of the desert,\" and people have eaten the cones raw or baked in hot ashes. And this peculiar survivor sits proudly on the coat of arms of Namibia, growing from a sand dune."
+      ],
+      "words": 345,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Welwitschia",
+        "requested": "Welwitschia",
+        "url": "https://en.wikipedia.org/wiki/Welwitschia",
+        "pageid": 68073,
+        "revid": 1390275248,
+        "revision_time": "2026-12-08T14:50:02Z"
+      }
+    },
     {
       "date": "2026-12-19",
       "title": "The Blue Stone That Painted Heaven (and Stained Monks' Teeth)",
