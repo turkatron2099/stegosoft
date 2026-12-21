@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-20T05:32:10-06:00",
+  "updated": "2026-12-21T05:38:18-06:00",
   "articles": [
+    {
+      "date": "2026-12-21",
+      "title": "Gamelan: The Bronze Orchestra That Rang Out Over Paris and Space",
+      "category": "Art and Music",
+      "paragraphs": [
+        "Imagine an orchestra where nearly everyone is hitting something. That is gamelan, the traditional ensemble music of the Javanese, Sundanese, and Balinese peoples of Indonesia, built mostly from percussion. Metallophones played with mallets carry much of the sound, while hand-drums called kendang keep the beat and guide the shifts from one section to the next.",
+        "The word itself is a clue. Gamelan comes from the Javanese word gamel, which refers to playing percussion or striking with a mallet. Another term, karawitan, describes classical gamelan music and comes from a word meaning intricate or finely worked, reflecting an ideal of smoothness and elegance. Someone with that refined sense is called a pangrawit, an honorific for esteemed musicians. There is even a tidy theory that the Javanese word gangsa comes from the materials of bronze gamelan: copper and tin, in proportions of three to ten.",
+        "Javanese mythology offers a grand origin story. The god Sang Hyang Guru, ruling from a palace on a mountain, needed a way to summon the other gods, so he invented the gong. For more complex messages, he made two more gongs, and the first gamelan set was born. History gives its own clues: the oldest known image of a musical ensemble appears on the 8th century Buddhist monument of Borobudur, where carved musicians play drums, flutes, bells, cymbals, and xylophones. The text notes that gamelan predates the Hindu-Buddhist culture that dominated early Indonesia, making it an indigenous art form.",
+        "Some gamelans are treated as royal treasures. The oldest known ensembles in the courts of Java, apparently from the 12th century, are still preserved and sounded only for rituals such as coronations and royal weddings. The general public is not allowed to own a similar set. The sacred Gamelan Sekaten is played for one week each year in front of the Grand Mosque, and its two rival courts each had a matching second half made.",
+        "In 2021, UNESCO inscribed gamelan on its list of the Intangible Cultural Heritage of Humanity. Yet its fame stretches far beyond Indonesia. On 31 March 1889, a gamelan from Sukabumi, West Java, took part in celebrating the inauguration of the Eiffel Tower in Paris. And in 1977, a piece of Javanese gamelan music composed by Mangkunegara IV was placed on gold-plated copper disks aboard both Voyager spacecraft, a message from Earth to any extraterrestrials who might find it."
+      ],
+      "words": 395,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Gamelan",
+        "requested": "Gamelan",
+        "url": "https://en.wikipedia.org/wiki/Gamelan",
+        "pageid": 101905,
+        "revid": 1391480568,
+        "revision_time": "2026-12-14T14:58:22Z"
+      }
+    },
     {
       "date": "2026-12-20",
       "title": "The Two-Leaf Wonder That Refuses to Die in the Desert",
