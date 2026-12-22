@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-21T05:38:18-06:00",
+  "updated": "2026-12-22T05:39:17-06:00",
   "articles": [
+    {
+      "date": "2026-12-22",
+      "title": "How a Mountain Fortress Gave English the Word Assassin",
+      "category": "Word Origins",
+      "paragraphs": [
+        "Every time you hear the word assassin, you are echoing a secretive order of mountain-castle dwellers who lived nearly a thousand years ago. The English word comes from the Arabic hashshashin, which shares roots with the word hashish. The link supposedly points to the order's tactics and to a popular but contested belief that many of their killings were carried out by people under the influence of the plant.",
+        "The real group was a Nizari Isma'ili Shia Muslim military order founded by Hasan-i Sabbah in 1090. Its state was a network of mountain castles in Persia and Syria, and its headquarters was Alamut Castle, high in the Alborz mountains of Persia. Sabbah and his followers captured it through subterfuge. He then adapted the fortress both to defend against enemies and to indoctrinate his followers. Spending his days there writing religious works and developing doctrines, he never left it again.",
+        "From those castles, the Assassins became a strategic threat to the powers around them. Over nearly 200 years they are believed to have killed hundreds of people, including three caliphs, a ruler of Jerusalem, and many Muslim and Christian leaders. Their targets included Fatimids, Abbasids, Seljuks and Crusaders alike. Conrad of Montferrat, the de facto King of Jerusalem, fell to an Assassin's blade in 1192. Even the great Saladin escaped two attempts on his life in 1175 and 1176.",
+        "The Western world learned about them through Marco Polo, who understood the name as coming from the word hashish. Earlier accounts survive in Arabic, Syriac and Persian sources, and later European scholars drew on medieval writers such as ibn al-Qalanisi, ibn al-Athir and Juvayni. Interestingly, the first two called the group batiniyya, a label that Isma'ilis themselves widely accepted.",
+        "The end came with the Mongols. In 1253 the order began to collapse under their campaign, and by 1256 the Assassin network had been defeated. Imam Rukn al-Din Khurshah surrendered the castles, and by 1275 the Mongols had officially ended the Nizari state.",
+        "Here is the delightful twist: the word that now means a lone killer in the shadows began as the name of an entire order. And its supposed link to a plant is still argued over today."
+      ],
+      "words": 366,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Order of Assassins",
+        "requested": "Order of Assassins",
+        "url": "https://en.wikipedia.org/wiki/Order_of_Assassins",
+        "pageid": 46435,
+        "revid": 1392355841,
+        "revision_time": "2026-12-19T07:27:42Z"
+      }
+    },
     {
       "date": "2026-12-21",
       "title": "Gamelan: The Bronze Orchestra That Rang Out Over Paris and Space",
