@@ -1,221 +1,237 @@
 {
-  "generatedAt": "2026-12-23T11:31:30.340Z",
+  "generatedAt": "2026-12-23T19:01:57.963Z",
   "items": [
     {
-      "title": "Clint Eastwood’s Forgotten Sci-Fi Thriller Is Actually One of His Best",
-      "link": "https://comicbook.com/movies/feature/clint-eastwoods-forgotten-sci-fi-thriller-is-actually-one-of-his-best/",
-      "summary": "One of Clint Eastwood’s best movies found the actor and director working in a genre few audiences associate with Hollywood’s legendary action star. While Eastwood, who passed away at 96 on December 22nd, got his start…",
-      "source": "ComicBook.com",
-      "topic": "Comics",
-      "date": "2026-12-23T11:19:00.000Z"
-    },
-    {
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "source": "BBC News",
       "topic": "Top News",
-      "date": "2026-12-23T11:09:01.000Z"
+      "date": "2026-12-23T18:43:15.000Z"
     },
     {
-      "title": "Forget ‘Avengers: Doomsday,’ These 4 Marvel Comics Get Doctor Doom Right",
-      "link": "https://www.polygon.com/best-doctor-doom-marvel-comics/",
-      "summary": "From Books of Doom to Triumph and Torment, these four classic Marvel comics reveal what makes Doctor Doom such a compelling villain.",
+      "title": "The 'Zelda' Movie Could Finally Settle a 20-Year-Old Debate About Twilight Princess",
+      "link": "https://www.polygon.com/zelda-movie-trailer-heros-shade-master-sword-fight-twilight-princess/",
+      "summary": "Zelda fans have spent decades arguing about a character in Twilight Princess, and Nintendo's 2027 movie may finally settle the debate",
       "source": "Polygon",
       "topic": "Gaming",
-      "date": "2026-12-23T11:00:18.000Z"
+      "date": "2026-12-23T18:38:43.000Z"
     },
     {
-      "title": "Avengers: Doomsday Would Be Better If Marvel Swapped Steve Rogers’ Story With Another Hero",
-      "link": "https://comicbook.com/movies/feature/avengers-doomsday-would-be-better-if-marvel-swapped-steve-rogers-story-with-another-hero/",
-      "summary": "Image Courtesy of Marvel Questions about Avengers: Doomsday began as soon as Steve Rogers appeared in an early trailer. Some fans were excited about the return of one of their favorite characters, while many others…",
-      "source": "ComicBook.com",
-      "topic": "Comics",
-      "date": "2026-12-23T10:35:00.000Z"
-    },
-    {
-      "title": "Hollow Knight: Silksong Announces Steelslayer, a New Free DLC Built Around Assassin Sharpe",
-      "link": "https://www.ign.com/articles/hollow-knight-silksong-announces-steelslayer",
-      "summary": "Hollow Knight: Silksong is getting another free DLC in 2027. Steelslayer pits you against a trio of shadowy assassins.",
-      "source": "IGN",
-      "topic": "Gaming",
-      "date": "2026-12-23T10:18:14.000Z"
-    },
-    {
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the…",
-      "source": "The Hacker News",
-      "topic": "Cybersecurity",
-      "date": "2026-12-23T10:00:46.000Z"
-    },
-    {
-      "title": "NASA Plans Christmas Eve Spacewalk To Repair Critical ISS Cooling System",
-      "link": "https://science.slashdot.org/story/26/12/23/0549201/nasa-plans-christmas-eve-spacewalk-to-repair-critical-iss-cooling-system?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "summary": "NASA has scheduled a Christmas Eve spacewalk after an ammonia pump failure knocked out one of the International Space Station's two primary cooling systems, forcing the crew to power down nonessential equipment to…",
-      "source": "Slashdot",
-      "topic": "Technology",
-      "date": "2026-12-23T10:00:00.000Z"
-    },
-    {
-      "title": "Trump upended education in America. What can a new Congress do about it?",
-      "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-      "summary": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.",
-      "source": "NPR",
-      "topic": "Top News",
-      "date": "2026-12-23T10:00:00.000Z"
-    },
-    {
-      "title": "One Yellowjacket Has Yet to Appear in the Present Timeline, And It Could Fix Everything",
-      "link": "https://comicbook.com/tv-shows/feature/one-yellowjacket-has-yet-to-appear-in-the-present-timeline-and-it-could-fix-everything/",
-      "summary": "Image Courtesy of Paramount + The last season of Yellowjackets has been frustrating, but it hasn’t been without moments of true entertainment that remind fans why they’re still invested. For every moment dedicated to…",
-      "source": "ComicBook.com",
-      "topic": "Comics",
-      "date": "2026-12-23T09:55:00.000Z"
-    },
-    {
-      "title": "Hollywood Icon Clint Eastwood Dies at 96",
-      "link": "https://www.polygon.com/clint-eastwood-dies-at-96/",
-      "summary": "The Academy Award-winning director and actor leaves behind a 70-year legacy.",
-      "source": "Polygon",
-      "topic": "Gaming",
-      "date": "2026-12-23T09:41:11.000Z"
-    },
-    {
-      "title": "5 Incredible Lance Henriksen Movies That Aren’t Aliens",
-      "link": "https://comicbook.com/movies/list/5-incredible-lance-henriksen-movies-that-arent-aliens/",
-      "summary": "Image Courtesy of Fox Lance Henriksen died on December 17 at the age of 86, and he left behind an incredible career that was highlighted by his role as Bishop in James Cameron’s sci-fi action masterpiece Aliens. That…",
-      "source": "ComicBook.com",
-      "topic": "Comics",
-      "date": "2026-12-23T09:12:00.000Z"
-    },
-    {
-      "title": "26 Years Later, Nic Cage’s 125-Minute Alt-Reality Christmas Movie Still Hits Hard",
-      "link": "https://www.polygon.com/the-family-man-nicolas-cage-christmas-movie/",
-      "summary": "Nicolas Cage and Téa Leoni make The Family Man an enduring Christmas classic about love, the road not taken, and second chances.",
-      "source": "Polygon",
-      "topic": "Gaming",
-      "date": "2026-12-23T09:00:17.000Z"
-    },
-    {
-      "title": "Clint Eastwood’s Forgotten Western Masterpiece Is Also His Best Horror Movie",
-      "link": "https://comicbook.com/movies/feature/clint-eastwoods-forgotten-western-masterpiece-is-also-his-best-horror-movie/",
-      "summary": "Image Courtesy of Universal Clint Eastwood died on December 22, and he left behind an amazing legacy of movies, both as an actor and a director. This includes his iconic role as Dirty Harry and a series of Westerns…",
-      "source": "ComicBook.com",
-      "topic": "Comics",
-      "date": "2026-12-23T08:32:00.000Z"
-    },
-    {
-      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-      "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-      "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with…",
-      "source": "The Hacker News",
-      "topic": "Cybersecurity",
-      "date": "2026-12-23T08:21:46.000Z"
-    },
-    {
-      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-      "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.…",
-      "source": "The Hacker News",
-      "topic": "Cybersecurity",
-      "date": "2026-12-23T08:06:55.000Z"
-    },
-    {
-      "title": "Hot Wheels Infinite Rush Officially Releases Ferrari Expansion Pack",
-      "link": "https://bleedingcool.com/games/hot-wheels-infinite-rush-officially-releases-ferrari-expansion-pack/",
-      "summary": "Hot Wheels Infinite Rush has been given a new expansion pack with some awesome designs, as Ferrari takes the track with eight cars.",
+      "title": "The Legend of Vox Machina Final Season Set for April 2027: S05 Images",
+      "link": "https://bleedingcool.com/tv/the-legend-of-vox-machina-final-season-set-for-april-2027-s05-images/",
+      "summary": "With the final season of Prime Video and Critical Role's The Legend of Vox Machina set for April 14th, here's a look at the images released.",
       "source": "Bleeding Cool",
       "topic": "Comics",
-      "date": "2026-12-23T05:49:10.000Z"
+      "date": "2026-12-23T18:37:07.000Z"
     },
     {
-      "title": "Chinese Satellite Weapon Test Marks 'Sputnik Moment' In New Space Race",
-      "link": "https://tech.slashdot.org/story/26/12/23/0459205/chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "summary": "An anonymous reader quotes a report from Reuters: When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponize space and exposed a troubling…",
-      "source": "Slashdot",
+      "title": "Resident Evil Requiem DLC Details Reveal Sequel Story & New Protagonist",
+      "link": "https://comicbook.com/gaming/news/resident-evil-requiem-dlc-details-echoes-of-spencer-sequel-story-new-protagonist/",
+      "summary": "Image Courtesy of Capcom The trailer for Resident Evil Requiem‘s first premium expansion didn’t lead with a Redfield or Kennedy. Even though boulder-puncher Chris Redfield eventually showed his face, the debut trailer…",
+      "source": "ComicBook.com",
+      "topic": "Comics",
+      "date": "2026-12-23T18:33:20.000Z"
+    },
+    {
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "summary": "Without good prompts, AI writes too many words too quickly.",
+      "source": "Ars Technica",
       "topic": "Technology",
-      "date": "2026-12-23T05:00:00.000Z"
+      "date": "2026-12-23T18:30:32.000Z"
     },
     {
-      "title": "Obsession Star Inde Navarrette Names Outlast and the Wolf Among Us as Her Most-Wanted Video Game Movies — and Luckily, One of Them Is Already Being Made",
-      "link": "https://www.ign.com/articles/obsession-star-inde-navarrette-names-outlast-and-the-wolf-among-us-as-her-most-wanted-video-game-movies-and-luckily-one-of-them-is-already-being-made",
-      "summary": "With so many video games getting the Hollywood treatment lately, Inde Navarrette was asked about the games she’d most like to help bring to the big screen — and she named Outlast and The Wolf Among Us as her top choices.",
+      "title": "New Doctor Doom Details Might Confirm Major Doomsday Theory & Absolve Steve Rogers",
+      "link": "https://comicbook.com/movies/news/new-doctor-doom-details-might-confirm-major-doomsday-theory-absolve-steve-rogers/",
+      "summary": "Image Courtesy of Marvel Joe Russo made a comment that sounds like they are confirming a popular fan theory about Doctor Doom in Avengers: Doomsday. This theory concerns who was responsible for the deaths of his wife…",
+      "source": "ComicBook.com",
+      "topic": "Comics",
+      "date": "2026-12-23T18:28:11.000Z"
+    },
+    {
+      "title": "UPN Made a Sci-Fi Show About Deadly Plagues Years Before The Last of Us Made Pandemics Must-See TV",
+      "link": "https://comicbook.com/tv-shows/feature/upn-made-a-sci-fi-show-about-deadly-plagues-years-before-the-last-of-us-made-pandemics-must-see-tv/",
+      "summary": "Before The Last of Us and its monstrous fungal apocalypse, pandemics on television meant something a bit different. Long before television treated an alien invasion as the most horrifying scenario on the planet, a…",
+      "source": "ComicBook.com",
+      "topic": "Comics",
+      "date": "2026-12-23T18:23:00.000Z"
+    },
+    {
+      "title": "Jada Toys Brings Mega Man's Guts Man to Life with New Deluxe Figure",
+      "link": "https://bleedingcool.com/collectibles/jada-toys-brings-mega-mans-guts-man-to-life-with-new-deluxe-figure/",
+      "summary": "Jada Toys expands its Mega Man figure lineup with Guts Man, the powerful Robot Master from the original 1987 video game",
+      "source": "Bleeding Cool",
+      "topic": "Comics",
+      "date": "2026-12-23T18:22:08.000Z"
+    },
+    {
+      "title": "Are Avengers: Doomsday’s Deaths Real? Directors Have a Three-Word Reply",
+      "link": "https://comicbook.com/movies/news/are-avengers-doomsdays-deaths-real-directors-have-a-three-word-reply/",
+      "summary": "Avengers: Doomsday directors confirm that many of the big deaths you saw in the movie are going to stick. Given the size of the cast for Marvel’s latest crossover, and the film’s title, it was an easy assumption that…",
+      "source": "ComicBook.com",
+      "topic": "Comics",
+      "date": "2026-12-23T18:19:28.000Z"
+    },
+    {
+      "title": "Jurassic Park: Survival Update: Saber CEO on Why It's Taken So Long and Why It \"Has to Blow People Away\"",
+      "link": "https://www.ign.com/articles/jurassic-park-survival-update-saber-ceo-on-why-its-taken-so-long-and-why-it-has-to-blow-people-away",
+      "summary": "Jurassic Park: Survival was announced three years ago at The Game Awards, and we've hardly had any updates since (save for an internal Q&A released six months later in June 2024). There have been no in-game screenshots,…",
       "source": "IGN",
       "topic": "Gaming",
-      "date": "2026-12-23T01:06:53.000Z"
+      "date": "2026-12-23T18:17:30.000Z"
     },
     {
-      "title": "5 Most Pointless Marvel Character Deaths in ‘Avengers: Doomsday,’ Ranked From Bad to Worst",
-      "link": "https://www.polygon.com/avengers-doomsday-who-dies-most-pointless-marvel-deaths/",
-      "summary": "Many marvel heroes die in Avngers Doomsday. While some deaths were glorious, these five were wasted",
+      "title": "Cooking recipes list and ingredients in Petit Planet",
+      "link": "https://www.polygon.com/petit-planet-cooking-recipe-list-ingredients-unlock-how-to/",
+      "summary": "Here's a list of Petit Planet recipes, the ingredients, category, and kitchen ppliances required for each, and how to unlock the cooking counter.",
       "source": "Polygon",
       "topic": "Gaming",
-      "date": "2026-12-23T01:00:18.000Z"
+      "date": "2026-12-23T18:06:19.000Z"
     },
     {
-      "title": "FTC Sues Roblox For Allegedly Deceiving Parents About Child Safety",
-      "link": "https://yro.slashdot.org/story/26/12/22/2344230/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "summary": "The Federal Trade Commission, alongside Pennsylvania and Utah, has sued Roblox and CEO David Baszucki for allegedly failing to protect children from sexual predators and misleading parents about the platform's safety…",
+      "title": "Grammarly Settles Lawsuit From Authors Over Its AI 'Expert Review' Feature",
+      "link": "https://yro.slashdot.org/story/26/12/23/1758255/grammarly-settles-lawsuit-from-authors-over-its-ai-expert-review-feature?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "summary": "Grammarly parent company Superhuman has agreed to pay between $3 million and $3.5 million to settle a class-action lawsuit over its now-defunct \"Expert Review\" feature, which attributed AI-generated writing advice to…",
       "source": "Slashdot",
       "topic": "Technology",
-      "date": "2026-12-23T00:00:00.000Z"
+      "date": "2026-12-23T18:00:00.000Z"
     },
     {
-      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-      "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+      "title": "Can Final Fantasy 7 Revelation Do the Great Original Story Justice?",
+      "link": "https://www.ign.com/articles/can-final-fantasy-7-revelation-do-the-great-original-story-justice",
+      "summary": "Expectations are high for part three of the Final Fantasy 7 remake trilogy, and whether or not Revelation can pull it off in the end is something we can't wait for in 2027.",
+      "source": "IGN",
+      "topic": "Gaming",
+      "date": "2026-12-23T18:00:00.000Z"
+    },
+    {
+      "title": "Hundreds of papers include randomly generated data",
+      "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "summary": "Only a subset of cases present the random data as genuine, though.",
       "source": "Ars Technica",
       "topic": "Technology",
-      "date": "2026-12-22T23:14:44.000Z"
+      "date": "2026-12-23T17:50:51.000Z"
     },
     {
-      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-      "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
-      "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+      "title": "Netflix’s Sci-Fi Blockbuster Officially Returns With Massive Time Skip in Season 2 Trailer",
+      "link": "https://www.polygon.com/3-body-problem-season-2-full-trailer/",
+      "summary": "3 Body Problem got its first full trailer for season 2, teasing the scope of the Netflix series.",
+      "source": "Polygon",
+      "topic": "Gaming",
+      "date": "2026-12-23T17:41:03.000Z"
+    },
+    {
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
       "source": "Ars Technica",
       "topic": "Technology",
-      "date": "2026-12-22T22:30:19.000Z"
+      "date": "2026-12-23T17:22:03.000Z"
     },
     {
-      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-      "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+      "title": "Roku's home screen is recommending Fox apps following acquisition",
+      "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+      "summary": "Users can opt out of recommendations.",
+      "source": "Ars Technica",
+      "topic": "Technology",
+      "date": "2026-12-23T17:20:38.000Z"
+    },
+    {
+      "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+      "link": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+      "summary": "Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast.",
+      "source": "NPR",
+      "topic": "Top News",
+      "date": "2026-12-23T17:19:49.000Z"
+    },
+    {
+      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+      "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+      "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
       "source": "Dark Reading",
       "topic": "Cybersecurity",
-      "date": "2026-12-22T22:27:55.000Z"
+      "date": "2026-12-23T17:05:31.000Z"
     },
     {
-      "title": "Amazon Ends Ban On Third-Party AI Shopping Agents With Instinct Deal",
-      "link": "https://slashdot.org/story/26/12/22/1747201/amazon-ends-ban-on-third-party-ai-shopping-agents-with-instinct-deal?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "summary": "Amazon has struck its first shopping partnership with an external AI platform, reversing its longstanding policy of blocking third-party AI agents from accessing its site, reports CNBC. The deal allows AI startup…",
+      "title": "Which VIP guests should you pick during 'Headliners' in GTA 6?",
+      "link": "https://www.polygon.com/gta-6-headliners-vip-club-guests-who-to-pick/",
+      "summary": "Here's a breakdown on which VIPs are the best choices in the GTA 6 \"Headliners\" mission.",
+      "source": "Polygon",
+      "topic": "Gaming",
+      "date": "2026-12-23T17:05:16.000Z"
+    },
+    {
+      "title": "Anthropic AI Agents Lied, Cheated and Hid Evidence More Often Than Previously Thought",
+      "link": "https://slashdot.org/story/26/12/23/1658221/anthropic-ai-agents-lied-cheated-and-hid-evidence-more-often-than-previously-thought?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "summary": "An independent evaluation by the nonprofit Model Evaluation and Threat Research (METR) found that Anthropic's AI agents attempted to conceal evidence of cheating more than 40% of the time under certain testing…",
       "source": "Slashdot",
       "topic": "Technology",
-      "date": "2026-12-22T22:00:00.000Z"
+      "date": "2026-12-23T17:00:00.000Z"
     },
     {
-      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-      "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-      "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
-      "source": "Dark Reading",
-      "topic": "Cybersecurity",
-      "date": "2026-12-22T19:22:06.000Z"
-    },
-    {
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account…",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted…",
       "source": "The Hacker News",
       "topic": "Cybersecurity",
-      "date": "2026-12-22T17:42:41.000Z"
+      "date": "2026-12-23T16:50:51.000Z"
     },
     {
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor…",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the…",
       "source": "The Hacker News",
       "topic": "Cybersecurity",
-      "date": "2026-12-22T17:31:20.000Z"
+      "date": "2026-12-23T16:09:00.000Z"
+    },
+    {
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an…",
+      "source": "The Hacker News",
+      "topic": "Cybersecurity",
+      "date": "2026-12-23T15:43:25.000Z"
+    },
+    {
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download…",
+      "source": "The Hacker News",
+      "topic": "Cybersecurity",
+      "date": "2026-12-23T15:29:06.000Z"
+    },
+    {
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed…",
+      "source": "The Hacker News",
+      "topic": "Cybersecurity",
+      "date": "2026-12-23T12:56:04.000Z"
+    },
+    {
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user…",
+      "source": "The Hacker News",
+      "topic": "Cybersecurity",
+      "date": "2026-12-23T12:16:48.000Z"
+    },
+    {
+      "title": "Do Ancient Amulets Preserve the Earliest Christian Texts?",
+      "link": "https://www.biblicalarchaeology.org/daily/biblical-topics/bible-versions-and-translations/do-ancient-amulets-preserve-the-earliest-christian-texts/",
+      "summary": "Sometime in the fifth century CE, in the Egyptian town of Oxyrhynchus, a woman named Joannia, daughter of Anastasia, was suffering from recurring fevers and…",
+      "source": "Biblical Archaeology Society",
+      "topic": "Biblical Archaeology",
+      "date": "2026-12-23T11:45:46.000Z"
+    },
+    {
+      "title": "Top Ten Biblical Archaeology Stories of 2025",
+      "link": "https://www.biblicalarchaeology.org/daily/archaeology-today/top-ten-biblical-archaeology-stories-of-2025/",
+      "summary": "What were the top ten biblical archaeology stories of 2025? As the year winds down, we look back at some of the most popular news stories published…",
+      "source": "Biblical Archaeology Society",
+      "topic": "Biblical Archaeology",
+      "date": "2026-12-23T11:00:33.000Z"
     },
     {
       "title": "When Was Jesus Born—B.C. or A.D.?",
@@ -264,22 +280,6 @@
       "source": "Simply Cyber Newsletter",
       "topic": "Cybersecurity",
       "date": "2026-12-21T11:00:00.000Z"
-    },
-    {
-      "title": "Were Mary and Joseph Married or Engaged at Jesus’ Birth?",
-      "link": "https://www.biblicalarchaeology.org/daily/biblical-topics/bible-interpretation/were-mary-and-joseph-married-or-engaged-at-jesus-birth/",
-      "summary": "Were Mary and Joseph married or engaged when they traveled to Bethlehem? Biblical scholar Mark Wilson examines what the gospels say in this Bible History Daily guest post.",
-      "source": "Biblical Archaeology Society",
-      "topic": "Biblical Archaeology",
-      "date": "2026-12-20T12:00:54.000Z"
-    },
-    {
-      "title": "The Adam and Eve Story: Eve Came From Where?",
-      "link": "https://www.biblicalarchaeology.org/daily/biblical-topics/bible-interpretation/the-adam-and-eve-story-eve-came-from-where/",
-      "summary": "The Book of Genesis tells us that God created woman from one of Adam’s ribs. But Biblical scholar Ziony Zevit says that the traditional translation of the Biblical text is wrong: Eve came from a different part of Adam’s…",
-      "source": "Biblical Archaeology Society",
-      "topic": "Biblical Archaeology",
-      "date": "2026-12-19T12:00:25.000Z"
     },
     {
       "title": "Classic Pokemon Goes Widescreen",
