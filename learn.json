@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-22T05:39:17-06:00",
+  "updated": "2026-12-23T05:39:18-06:00",
   "articles": [
+    {
+      "date": "2026-12-23",
+      "title": "The Bugs That Sleep for 17 Years and Wake Up Singing",
+      "category": "Nature",
+      "paragraphs": [
+        "Imagine spending 99.5 percent of your life underground, then bursting into the sunlight for just a few weeks of singing, dating, and family planning. That is the strange schedule of the periodical cicadas of eastern North America, seven species of the genus Magicicada that emerge every 13 or 17 years.",
+        "The name \"periodical\" comes from their remarkable synchronization. In any one location, nearly all the cicadas emerge as adults in the same year. Underground, the nymphs sip fluids from tree roots and pass through five stages of development. Then, on a spring evening when the soil about eight inches down climbs above 64 degrees Fahrenheit, they tunnel out in tremendous numbers, sometimes more than 1.5 million per acre. They climb trees, walls, fenceposts, and even parked car tires to shed their skins one last time. Fresh adults start off off-white and darken within an hour.",
+        "Then comes the concert. Males gather in chorus trees and sing to attract females, and the din can reach 100 decibels nearby. Females answer with timed wing-flicks. Afterward, a female cuts V-shaped slits in young twigs and lays about 20 eggs in each, for 600 or more in all. By mid-July, every adult has died. The eggs hatch in six to ten weeks, and the new nymphs drop to the ground and burrow in for another long wait.",
+        "Why 13 and 17? One idea is that prime numbers help them dodge predators. A predator with a three-year cycle, for example, would rarely line up with the cicadas' big year. Mostly, though, the sheer numbers do the work: predators simply cannot eat them all.",
+        "Their arrival ripples through the neighborhood. Trees grow less the year before an emergence, because the nymphs are feeding on their roots. Wild turkeys feast on the fallen adults, while the decomposing carcasses feed the forest floor. They are not locusts, either, despite the nickname. They are true bugs, and they cannot sting.",
+        "Here is the delightful part: the nymphs seem to count years by sensing seasonal changes in the sap of their host trees. When scientists tricked a grove into losing and regrowing its leaves twice in one calendar year, the cicadas feeding on those trees emerged after just 16 years instead of 17."
+      ],
+      "words": 373,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Periodical cicadas",
+        "requested": "Periodical cicadas",
+        "url": "https://en.wikipedia.org/wiki/Periodical_cicadas",
+        "pageid": 594964,
+        "revid": 1383853954,
+        "revision_time": "2026-11-05T04:29:46Z"
+      }
+    },
     {
       "date": "2026-12-22",
       "title": "How a Mountain Fortress Gave English the Word Assassin",
