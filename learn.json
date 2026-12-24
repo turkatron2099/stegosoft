@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-23T05:39:18-06:00",
+  "updated": "2026-12-24T05:37:17-06:00",
   "articles": [
+    {
+      "date": "2026-12-24",
+      "title": "Chocolate: From Bitter Foam to Silky Bar",
+      "category": "Food and Drink",
+      "paragraphs": [
+        "Imagine a chocolate bar that no one would recognize as chocolate: bitter, frothy, and meant to be sipped. That was the original deal. For most of its history, chocolate was a drink, and the journey from that foamy cup to the snappy, glossy bar in your hand is a surprisingly long one.",
+        "It starts with the cacao tree, whose scientific name, Theobroma, means \"food of the gods.\" People in what is now Ecuador were using it for food at least 5,300 years ago. Later, the Mayans and Aztecs treated cacao as a gift from the gods, and the beans even served as currency. Their chocolate was a bitter drink flavored with vanilla, earflower, or chili, and capped with dark brown foam made by pouring the liquid from a height between containers.",
+        "Spanish explorers brought chocolate to Europe in the 16th century, where it proved to be an acquired taste. Europeans sweetened it, warmed it, and spiced it, and for a long time it stayed a drink for the elite. Then the 19th century changed everything. In 1828, Coenraad Johannes van Houten patented a hydraulic press that separated cocoa butter from chocolate liquor. Add engine-powered milling, modern milk chocolate, and a process called conching, and a worker in 1890 could make fifty times more chocolate than before the Industrial Revolution.",
+        "Modern chocolate making is part farming, part chemistry. Beans are fermented by naturally occurring yeasts and bacteria for up to seven days, dried, roasted, shelled, and ground into liquor. Conching then grinds particles smaller than your tongue can detect, which is why good chocolate feels so smooth. Finally, tempering coaxes cocoa butter into one of its six crystal forms, called Form V, the only one that gives chocolate its snap and shine.",
+        "Even the word is a puzzle. Many people assume it comes from the Aztec word chocolatl, but early texts used a different word, cacahuatl, meaning \"cacao water.\" Scholars still argue about where chocolate really came from.",
+        "Here is a delightful last detail: if your chocolate turns whitish after a stint in the fridge, it is just fat or sugar crystals rising to the surface. It is still safe to eat, and melting and retempering it can bring it back."
+      ],
+      "words": 370,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Chocolate",
+        "requested": "Chocolate",
+        "url": "https://en.wikipedia.org/wiki/Chocolate",
+        "pageid": 7089,
+        "revid": 1390883309,
+        "revision_time": "2026-12-11T08:59:52Z"
+      }
+    },
     {
       "date": "2026-12-23",
       "title": "The Bugs That Sleep for 17 Years and Wake Up Singing",
