@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-24T05:37:17-06:00",
+  "updated": "2026-12-26T05:38:59-06:00",
   "articles": [
+    {
+      "date": "2026-12-26",
+      "title": "The Japanese Art of Making Broken Things Golden",
+      "category": "Art and Music",
+      "paragraphs": [
+        "What if the best thing you could do with a broken bowl was make the break the star of the show? That is the idea behind kintsugi, the Japanese art of repairing broken pottery with urushi lacquer dusted or mixed with powdered gold, silver, or platinum. The name means \"golden joinery,\" and it is also called kintsukuroi, or \"golden repair.\"",
+        "Nobody knows exactly how it began, but one theory points to the late 15th century. The shōgun Ashikaga Yoshimasa supposedly sent a damaged Chinese tea bowl back to China for repairs. It came home held together with simple metal staples, which may have nudged Japanese craftsmen to look for a more beautiful fix. Another account says that such \"ugliness\" was seen as inspirational and Zen-like, because it suggested beauty in broken things. That bowl was prized for its big staples, which looked like a locust.",
+        "Behind the gold is a way of thinking. Kintsugi treats breakage and repair as part of an object's history, not something to hide. It is similar to wabi-sabi, an embrace of the flawed and imperfect, and it connects to mushin, or \"no mind,\" which includes non-attachment and acceptance of change. A kintsugi piece is, as one description puts it, permanently both evidence of crisis and cure.",
+        "The craft itself takes patience. Mended pottery rests in a humid storage space called a furo, which means \"bath,\" at 90 percent humidity for anywhere from two days to two weeks while the lacquer hardens. Traditionally that was a wooden cupboard with bowls of hot water, but thick cardboard boxes work too, as do large vessels of rice, beans, or sand.",
+        "Today kintsugi inspires artists far beyond the tea room. It has appeared in exhibitions at the Freer Gallery at the Smithsonian and the Metropolitan Museum of Art. Karen LaMonte used it to repair sculptures broken in a kiln explosion, and Victor Solomon repaired a fractured public basketball court in South Los Angeles with gold-dusted resin.",
+        "And here is the delightful twist: collectors grew so enamored of golden seams that some were accused of deliberately smashing valuable pottery just so it could be repaired. Apparently, a few people loved the mend more than the unbroken bowl."
+      ],
+      "words": 367,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Kintsugi",
+        "requested": "Kintsugi",
+        "url": "https://en.wikipedia.org/wiki/Kintsugi",
+        "pageid": 21786696,
+        "revid": 1390647527,
+        "revision_time": "2026-12-10T09:16:54Z"
+      }
+    },
     {
       "date": "2026-12-24",
       "title": "Chocolate: From Bitter Foam to Silky Bar",
