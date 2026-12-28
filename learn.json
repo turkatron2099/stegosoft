@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-27T20:37:17-06:00",
+  "updated": "2026-12-28T05:43:34-06:00",
   "articles": [
+    {
+      "date": "2026-12-28",
+      "title": "The Great Salmon Homecoming: A Journey Guided by Smell and Magnets",
+      "category": "Nature",
+      "paragraphs": [
+        "Imagine swimming for years across a vast ocean, then finding your way back to the exact patch of gravel where you were born. That is the everyday miracle of the salmon run, an annual migration in which salmon leave the sea and fight their way up rivers to spawn.",
+        "Salmon are anadromous, a word from the Greek for \"running upward.\" They hatch in fresh water, spend their youth in rivers or lakes, and then head out to sea, where they gain most of their body mass. Along the way they pass through a parade of costumes: tiny larvae called alevin living off a yolk sac, spotted and barred juveniles called parr, and silvery smolt whose shiny scales help confuse ocean predators. When they reach sexual maturity, the adults turn around and head home.",
+        "How do they find it? Scientists think salmon use magnetoreception to locate the general position of their home river. In 1988, researchers found iron in the form of magnetite in the skulls of sockeye salmon, in amounts sufficient for sensing magnetic fields. Once close, the fish switch to smell. Hasler and his students showed in 1978 that the scent of a river becomes imprinted on salmon when they are smolts, just before they head to sea. Returning fish can even recognize the smell of tributary streams as they move up the main river.",
+        "The trip is brutal. Salmon stop feeding during the run, and some battle hundreds of miles against rapids and strong currents. Chinook and sockeye salmon from central Idaho travel 900 miles and climb nearly 7,000 feet. They leap waterfalls, with vertical jumps recorded as high as 12 feet. Meanwhile, their bodies transform: the silvery blue darkens, males can grow canine-like teeth, and their jaws develop a hooked curve called a kype. Some males even grow large humps.",
+        "The finale feeds an entire ecosystem. After spawning, all Pacific salmon and most Atlantic salmon die, and their carcasses release nitrogen, sulfur, carbon and phosphorus from the ocean into forests, wetlands and streams. Grizzly bears and bald eagles feast on the bounty. And here is a lovely twist: a small number of salmon do not go home at all, straying to other streams. That wandering is important, because otherwise new habitats could never be colonized."
+      ],
+      "words": 378,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Salmon run",
+        "requested": "Salmon run",
+        "url": "https://en.wikipedia.org/wiki/Salmon_run",
+        "pageid": 907207,
+        "revid": 1392638669,
+        "revision_time": "2026-12-21T04:50:36Z"
+      }
+    },
     {
       "date": "2026-12-27",
       "title": "The Enchanted Isles: Where Volcanoes Are Still Building Land",
