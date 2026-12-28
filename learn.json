@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-26T05:38:59-06:00",
+  "updated": "2026-12-27T20:37:17-06:00",
   "articles": [
+    {
+      "date": "2026-12-27",
+      "title": "The Enchanted Isles: Where Volcanoes Are Still Building Land",
+      "category": "Geography",
+      "paragraphs": [
+        "Imagine a place so tricky to sail that early sailors nicknamed it the Enchanted Isles. The Galápagos Islands, sitting on the equator in the Eastern Pacific, earned that name because of the winds and currents that made them so hard to navigate. Their official name comes from something far slower: the giant tortoises, called galápagos in Spanish, that once defined the place.",
+        "The islands are about 898 kilometers west of South America, and they belong to Ecuador. Altogether there are 127 islands, islets, and rocks, but only 19 are bigger than one square kilometer. Isabela is the giant, making up close to three-fifths of the total land area. The highest point, Volcán Wolf, reaches 1,700 meters. Together the land adds up to about 8,000 square kilometers, scattered across 45,000 square kilometers of ocean.",
+        "This is a landscape still under construction. The archipelago sits atop a hotspot, where a plume of hot material from deep in the Earth melts the crust from below and creates volcanoes. The oldest islands have sunk beneath the sea as they drifted away, while the youngest, Isabela and Fernandina, are still being formed. Between 1961 and 2011, the archipelago's nine active volcanoes erupted 24 times. In 2018, Sierra Negra began erupting for the first time since 2005, sending lava toward the coast.",
+        "People arrived late. There is no firm evidence that anyone settled the islands before Bishop Tomás de Berlanga stumbled upon them by accident in 1535. Later, pirates used them as a base to raid Spanish ships, and the goats and rats they introduced badly damaged some island ecosystems. British sailors did much of the mapping, and Charles Darwin visited in the 1830s. The unique species he studied helped inspire his theory of evolution by natural selection.",
+        "Today the islands are protected as a national park and marine reserve, and about 300,000 visitors arrive each year. Even the airport has gone green, using recycled materials for expansion and renewable energy. And here is a delightful twist: the islands straddle the equator, with Volcán Wolf and Volcán Ecuador sitting right on the line, yet the International Hydrographic Organization still considers the whole archipelago part of the South Pacific."
+      ],
+      "words": 362,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Galápagos Islands",
+        "requested": "Galápagos Islands",
+        "url": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_Islands",
+        "pageid": 171118,
+        "revid": 1392584387,
+        "revision_time": "2026-12-20T23:08:26Z"
+      }
+    },
     {
       "date": "2026-12-26",
       "title": "The Japanese Art of Making Broken Things Golden",
