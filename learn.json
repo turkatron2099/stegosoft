@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-28T05:43:34-06:00",
+  "updated": "2026-12-29T05:36:28-06:00",
   "articles": [
+    {
+      "date": "2026-12-29",
+      "title": "The Sticky Sap That Became a 12,600-Year-Old Art Form",
+      "category": "How It's Made",
+      "paragraphs": [
+        "What do a tree's dried sap, a pile of gold cut-outs, and a Buddhist statue made of cloth have in common? They are all chapters in the long, glossy story of lacquerware, objects decoratively covered with lacquer. The category is wonderfully broad: bowls, tableware, small things people carry around, furniture, and even coffins.",
+        "The best-known type, sometimes called true lacquer, comes from the dried sap of the lacquer tree, Toxicodendron vernicifluum, and is common in East Asia. Before the lacquer goes on, an object might be painted, inlaid with shell, or carved. Afterward, the lacquer can be dusted with gold or silver. Other lacquers are made from a variety of plants and insects, and traditions in Southeast Asia, South Asia, and the Americas arose independently. European attempts to imitate the East Asian original, such as Japanning, are loosely called imitation lacquer.",
+        "The craft is astonishingly old. The oldest lacquer tree found dates to Japan's Jōmon period, 12,600 years ago. Burial ornaments from Jōmon tombs at the Kakinoshima site in Hokkaido are considered the oldest lacquerware in the world. In China, the earliest known piece is thought to be a red wooden bowl from a Hemudu culture site in Zhejiang, from around the 5th millennium BC.",
+        "Chinese artisans kept pushing the technique further. By the Shang dynasty, lacquer work was a sophisticated decorative art. During the Eastern Zhou period, the kingdom of Chu, with its warm climate, cultivated lacquer trees on a massive scale and turned lacquerware into a commercial export business. In the Han dynasty, special administrations were set up to organize the labor. Tang craftsmen cut thin sheets of gold or silver into birds, animals, and flowers, pressed them onto the surface, added more layers of lacquer, then ground the top away to reveal the glittering shapes beneath. It was slow and costly, but highly prized.",
+        "Song dynasty artists added carved lacquer, built up from thin coat after thin coat and then sculpted into three-dimensional designs. Knowledge of these methods traveled to Korea and Japan, arriving in Japan with Buddhism by the 8th century. There, dry lacquer became popular for Buddhist statues, built up from layers of lacquer-soaked cloth.",
+        "And here is the delightful twist: one Chinese export style is called Coromandel lacquer, not because it was made on India's Coromandel coast, but because that was the route it took to reach European markets."
+      ],
+      "words": 395,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Lacquerware",
+        "requested": "Lacquerware",
+        "url": "https://en.wikipedia.org/wiki/Lacquerware",
+        "pageid": 879441,
+        "revid": 1388430917,
+        "revision_time": "2026-11-28T04:42:52Z"
+      }
+    },
     {
       "date": "2026-12-28",
       "title": "The Great Salmon Homecoming: A Journey Guided by Smell and Magnets",
