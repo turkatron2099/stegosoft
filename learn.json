@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-29T05:36:28-06:00",
+  "updated": "2026-12-30T05:36:56-06:00",
   "articles": [
+    {
+      "date": "2026-12-30",
+      "title": "The Desert So Dry That Mars Scientists Come to Visit",
+      "category": "Geography",
+      "paragraphs": [
+        "Imagine a place where some weather stations have never recorded a single drop of rain. That place is the Atacama Desert, a strip of land about 1,000 miles long on the Pacific coast of northern Chile. It is the driest nonpolar desert in the world, and it even receives less precipitation than the polar deserts.",
+        "Oddly, the Atacama is not scorching. Its temperatures stay mild year-round, thanks to a cool ocean current and a strong Pacific high-pressure system. The real story is the missing water. The driest region sits between two mountain chains, the Andes and the Chilean Coast Range, which are tall enough to block moisture from both the Pacific and the Atlantic. The result is a rain shadow on both sides. Around the abandoned mining town of Yungay, average rainfall is about 0.6 inches a year, and some spots get just a sliver of that. Some evidence suggests the Atacama may have had no significant rainfall from 1570 to 1971.",
+        "The desert may also be the oldest on Earth, with extreme dryness stretching back millions of years. It is so arid that many mountains higher than 20,000 feet have no glaciers at all. Still, life finds a way. A marine fog called the camanchaca drifts in and gives just enough moisture for algae, lichens, and even some cacti. Over 500 plant species have been gathered here, including the llareta, a pillow-shaped plant that grows about half an inch a year, which makes many of them over 3,000 years old. In years with enough rain, the desert bursts into bloom between September and November.",
+        "Animals make do, too. Humboldt penguins nest in desert cliffs above the ocean, Andean flamingos wade in high-altitude salt flats, and Darwin's leaf-eared mouse scampers through the dry terrain.",
+        "Because it looks and behaves so much like another world, the Atacama has become a rehearsal stage for Mars. NASA uses it to test instruments, and researchers found that copies of the Viking Mars lander life-detection tests missed signs of life in Atacama soil near Yungay. Scientists have also reported a \"dark microbiome\" of unfamiliar microorganisms there.",
+        "Here is the twist: fossils of a capybara, a semiaquatic rodent, and palm tree traces show that about 8.8 million years ago this famously parched land had freshwater rivers, coastal wetlands, and palm canopies."
+      ],
+      "words": 385,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Atacama Desert",
+        "requested": "Atacama Desert",
+        "url": "https://en.wikipedia.org/wiki/Atacama_Desert",
+        "pageid": 18952975,
+        "revid": 1393285763,
+        "revision_time": "2026-12-25T17:57:37Z"
+      }
+    },
     {
       "date": "2026-12-29",
       "title": "The Sticky Sap That Became a 12,600-Year-Old Art Form",
