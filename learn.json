@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-30T05:36:56-06:00",
+  "updated": "2026-12-31T05:30:55-06:00",
   "articles": [
+    {
+      "date": "2026-12-31",
+      "title": "The Roman Dome That Refuses to Fall Down",
+      "category": "Architecture and Places",
+      "paragraphs": [
+        "Imagine building something so well that, almost two thousand years later, nobody has made a bigger unreinforced concrete dome. That is the Pantheon in Rome, and it still holds the world record.",
+        "The building is a charming puzzle of round and square. Out front stands a porch of large granite columns, eight across the first row and two groups of four behind, all topped with a pediment. Step through, and a rectangular vestibule leads you into a great round hall under a coffered concrete dome. At the very top is an oculus, an open hole to the sky. Here is a neat trick: the height to that opening and the width of the interior circle are the same, 43 metres, or 142 feet.",
+        "Who built it? That is surprisingly tangled. The first temple was commissioned by Marcus Vipsanius Agrippa under Augustus, but it burned down, was rebuilt, and burned again. The present building was completed under the emperor Hadrian and probably dedicated around AD 126. Yet Hadrian chose to carve Agrippa's original inscription onto the new front, so the date of construction is uncertain. Even the Roman writer Cassius Dio, only about 75 years later, mistakenly credited Agrippa for the domed building.",
+        "The name is a mystery too. Pantheon comes from Greek words meaning of all the gods, but scholars question whether it was truly a temple to every god. Cassius Dio guessed the name came either from the many statues of gods inside or from the dome's resemblance to the heavens. One scholar suggests it may have been merely a nickname.",
+        "What saved the Pantheon was simply never being abandoned. In AD 609, the Byzantine emperor Phocas gave it to Pope Boniface IV, who turned it into a church dedicated to St. Mary and the Martyrs. That kept it safe from the worst of the plundering that hit most of ancient Rome, though in 663 Emperor Constans II still stripped off its bronze roof tiles and sent them to Constantinople.",
+        "And the delightful kicker? Twenty-eight cartloads of martyrs' relics were said to have been carted in from the catacombs and placed beneath the high altar, a fitting welcome for a building that simply would not quit."
+      ],
+      "words": 367,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Pantheon, Rome",
+        "requested": "Pantheon, Rome",
+        "url": "https://en.wikipedia.org/wiki/Pantheon,_Rome",
+        "pageid": 340002,
+        "revid": 1393013413,
+        "revision_time": "2026-12-23T18:13:17Z"
+      }
+    },
     {
       "date": "2026-12-30",
       "title": "The Desert So Dry That Mars Scientists Come to Visit",
