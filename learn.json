@@ -1,6 +1,29 @@
 {
-  "updated": "2027-01-01T21:14:30-06:00",
+  "updated": "2027-01-02T05:31:41-06:00",
   "articles": [
+    {
+      "date": "2027-01-02",
+      "title": "Why Blacksmiths Are Named for a Layer of Black Crust",
+      "category": "How It's Made",
+      "paragraphs": [
+        "Here's a riddle for your next trivia night: why is a blacksmith called a blacksmith? The answer isn't soot or a dark shop. The \"black\" refers to firescale, a layer of oxides that forms on the surface of the metal as it heats. The \"smith\" part comes from an Old English word that meant, simply, a skilled worker.",
+        "That skilled worker once did a lot. Blacksmiths made gates, railings, tools, cooking utensils, furniture, sculpture, and weapons. In former times a blacksmith knew how to make and repair everything from complex armor to simple nails or lengths of chain.",
+        "The secret to the job is color. As iron heats, it glows red, then orange, yellow, and finally white. The sweet spot for most forging is a bright yellow-orange. Because smiths need to read those colors, they keep their lighting consistent, and direct sunlight is a problem because it hides the glow.",
+        "Once the metal is soft, the smith hammers it into shape rather than cutting it away. Drawing lengthens a piece by making it thinner or narrower. Upsetting does the opposite, making metal thicker by shortening it, a bit like hammering a nail into the end of a hot rod. Bending, punching, and swaging round out the toolkit. Even a hole is usually made by pushing metal aside, not drilling it out. Smiths often mix these moves. Stretching a chisel makes it spread wider, so the smith turns it on its side and hammers it back down to keep it the right width.",
+        "Then there's forge welding, where two pieces are heated until they are nearly molten and hammered into one. Judging the right moment is tricky, because pulling the metal out to look at it exposes it to air. So some smiths poke the hot metal with a bit of steel wire. When the wire sticks, the temperature is right, because a tiny weld forms right where it touches.",
+        "For the heaviest jobs, the smith had help: a striker, often an apprentice, who swung the sledgehammer. The smith held the hot iron with tongs and tapped the exact spot with a small hammer, and the striker answered with a mighty blow. It was a hammered conversation in code."
+      ],
+      "words": 368,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Blacksmith",
+        "requested": "Blacksmith",
+        "url": "https://en.wikipedia.org/wiki/Blacksmith",
+        "pageid": 145092,
+        "revid": 1391051158,
+        "revision_time": "2026-12-12T02:15:58Z"
+      }
+    },
     {
       "date": "2027-01-01",
       "title": "The Sponge Divers Who Found a Shipwreck Full of Treasure",
