@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-31T05:30:55-06:00",
+  "updated": "2027-01-01T21:14:30-06:00",
   "articles": [
+    {
+      "date": "2027-01-01",
+      "title": "The Sponge Divers Who Found a Shipwreck Full of Treasure",
+      "category": "History",
+      "paragraphs": [
+        "Imagine surfacing from the deep and telling your captain you saw a heap of rotting corpses and horses on the seafloor. That is exactly what diver Elias Stadiatis did around Easter 1900, off the Greek island of Antikythera. His captain, Dimitrios Kondos, assumed he was drunk on nitrogen from his breathing air. So Kondos suited up and went down to see for himself.",
+        "He came back up holding the arm of a bronze statue. The sponge divers, who had only stopped at the island to wait for favorable winds, had stumbled onto a Roman-era shipwreck from the second quarter of the first century BC. Kondos reported the find to authorities in Athens, and Hellenic Navy vessels were soon sent to help. By the middle of 1901, the haul included bronze statues, thirty-six marble sculptures, a bronze lyre, and pieces of glasswork. The work came at a cost, though: one diver died and two were paralyzed by decompression sickness.",
+        "The most famous discovery came on 17 May 1902, when archaeologist Valerios Stais was studying the recovered items in Athens. He noticed that a badly corroded lump of bronze had a gear wheel embedded in it, along with legible Greek inscriptions. It became known as the Antikythera mechanism, and many people regard it as the world's oldest known analog computer.",
+        "Dating the wreck was a puzzle. Some scholars guessed the ship carried loot taken by the Roman general Sulla from Athens in 86 BC. But coins found in the 1970s, during work by Jacques Cousteau and his associates, were minted between 76 and 67 BC, ruling that out. A carbon-dated hull plank pointed to 220 BC, which was explained by presuming the wood came from an old tree cut long before the ship sank.",
+        "Modern expeditions keep turning up surprises: lead anchors, ornate glass bowls, a gold ring, and a 100-kilogram lead weapon called a dolphin, meant to be dropped through the hull of an attacking ship. It is the only war dolphin ever discovered. In 2022, divers removed three 8.5-ton boulders that had partly covered the wreck, and found human teeth that could reveal who sailed aboard. One archaeologist called the site the richest in the ancient world, and it is still giving up its secrets."
+      ],
+      "words": 375,
+      "model": "claude-sonnet-5-5",
+      "source": {
+        "title": "Antikythera wreck",
+        "requested": "Antikythera wreck",
+        "url": "https://en.wikipedia.org/wiki/Antikythera_wreck",
+        "pageid": 5385175,
+        "revid": 1385971093,
+        "revision_time": "2026-11-16T05:06:40Z"
+      }
+    },
     {
       "date": "2026-12-31",
       "title": "The Roman Dome That Refuses to Fall Down",
